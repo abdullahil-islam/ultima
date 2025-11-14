@@ -1,0 +1,70 @@
+<odoo>
+    <template id="s_ultima_home_water_quality" name="ULTIMA Water Quality">
+        <section class="ult_home_water_quality_wrapper o_snippet_body">
+            <div class="water-quality-wrap">
+                <div class="container">
+                    <div class="water-quality">
+                        <div class="check-report">
+                            <h2>
+                                Not mere a purifier, you need a water treatment based on your water quality.
+                            </h2>
+                            <h1 class="ult-section-heading waves heading">Check your area</h1>
+                            <h1 class="ult-section-heading waves heading">test report now</h1>
+<!--                            <img src="/ultima_website_snippets/static/src/img/img_check_your_area.png"-->
+<!--                                 alt="Check your area test support now"/>-->
+                            <img src="/ultima_website_snippets/static/src/img/img_frame_2147224696.png"
+                                 alt="People icons"/>
+                            <p>Already 6,564 responsible people has checked their water</p>
+                            <button>Grab your report</button>
+                        </div>
+
+                        <div class="toxin-rate">
+                            <div id="toxinRateCarousel" class="carousel s_carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+                                <div class="carousel-inner">
+                                    <!-- Slide 1 -->
+                                    <div class="carousel-item active">
+                                        <img src="/ultima_website_snippets/static/src/img/toxin_rate_dh.svg"
+                                             class="img-fluid"
+                                             alt="Toxin Rate"/>
+                                    </div>
+                                    <!-- Slide 2 -->
+                                    <div class="carousel-item">
+                                        <img src="/ultima_website_snippets/static/src/img/toxin_rate_kh.svg"
+                                             class="img-fluid"
+                                             alt="Toxin Rate"/>
+                                    </div>
+                                    <!-- Slide 3 -->
+                                    <div class="carousel-item">
+                                        <img src="/ultima_website_snippets/static/src/img/toxin_rate_mymn.svg"
+                                             class="img-fluid"
+                                             alt="Toxin Rate"/>
+                                    </div>
+                                    <!-- Slide 4 -->
+                                    <div class="carousel-item">
+                                        <img src="/ultima_website_snippets/static/src/img/toxin_rate_raj.svg"
+                                             class="img-fluid"
+                                             alt="Toxin Rate"/>
+                                    </div>
+                                    <!-- Slide 5 -->
+                                    <div class="carousel-item">
+                                        <img src="/ultima_website_snippets/static/src/img/toxin_rate_syl.svg"
+                                             class="img-fluid"
+                                             alt="Toxin Rate"/>
+                                    </div>
+                                </div>
+                                <a class="carousel-control-prev o_not_editable o_we_no_overlay" role="img" aria-label="Previous" title="Previous" href="#toxinRateCarousel" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                    <span class="visually-hidden o_default_snippet_text">Previous</span>
+                                </a>
+                                <a class="carousel-control-next o_not_editable o_we_no_overlay" role="img" aria-label="Next" title="Next" href="#toxinRateCarousel" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                    <span class="visually-hidden o_default_snippet_text">Next</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

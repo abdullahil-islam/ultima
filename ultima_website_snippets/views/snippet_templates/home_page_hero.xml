@@ -1,0 +1,48 @@
+<odoo>
+    <!-- Hero Section -->
+    <template id="s_ultima_hero" name="ULTIMA Hero">
+        <section class="ult_hero_section_wrapper o_snippet_body">
+            <div class="container hero">
+                <div>
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <div class="hero-title">
+                                <p class="hero-subtitle">REASONABLY IT IS ULTIMA</p>
+                                <h2 class="ult-section-heading waves" style="font-size: clamp(32px, 7vw, 96px);">The
+                                    Best RO-Purifier in
+                                </h2>
+                                <h2 class="ult-section-heading waves" style="font-size: clamp(32px, 7vw, 96px);">
+                                    Bangladesh
+                                </h2>
+                            </div>
+                            <p class="hero-description">
+                                We provide test driven water treatment solution
+                            </p>
+<!--                            <a href="#" class="cta-button">-->
+<!--                                Start with a free water test-->
+<!--                                <img src="/ultima_website_snippets/static/src/img/img_vector.svg"-->
+<!--                                     alt="Arrow"-->
+<!--                                     style="margin-left: 8px;"/>-->
+<!--                            </a>-->
+                            <p/>
+                        </div>
+                        <img
+                                src="/ultima_website_snippets/static/src/img/img_frame_2147224812.png"
+                                alt="ULTIMA Water Purifier"
+                                class="hero-image"
+                        />
+                        <!--                        <div class="hero-video-wrapper">-->
+                        <!--                            <iframe-->
+                        <!--                                src="https://www.youtube.com/embed/jwIgcXCTmgA?autoplay=1"-->
+                        <!--                                title="YouTube video player"-->
+                        <!--                                frameborder="0"-->
+                        <!--                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"-->
+                        <!--                                allowfullscreen="1">-->
+                        <!--                            </iframe>-->
+                        <!--                        </div>-->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

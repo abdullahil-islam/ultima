@@ -1,0 +1,163 @@
+<odoo>
+    <template id="s_ultima_features" name="ULTIMA Features">
+        <section class="ult_feature_section_wrapper o_snippet_body">
+            <div class="features mb-5">
+                <div class="container">
+                    <h2 class="ult-section-title">What Makes</h2>
+                    <h2 class="ult-section-heading waves mb-4">ULTIMA RO The Best ?</h2>
+
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-head">
+                                <div class="feature-icon">
+                                    <img src="/ultima_website_snippets/static/src/img/img_fi_9401613.svg" alt="Water test"/>
+                                </div>
+                                <h3 class="feature-title">Water test driven customized solution</h3>
+                            </div>
+                            <p class="feature-description">Ultima Water Purifier delivers excellent performance even
+                                in low water pressure conditions.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-head">
+                                <div class="feature-icon">
+                                    <img src="/ultima_website_snippets/static/src/img/img_fi_11394698.svg" alt="Low pressure"/>
+                                </div>
+                                <h3 class="feature-title">Low pressure performance</h3>
+                            </div>
+                            <p class="feature-description">Ultima Water Purifier delivers excellent performance even
+                                in low water pressure conditions.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-head">
+                                <div class="feature-icon">
+                                    <img src="/ultima_website_snippets/static/src/img/img_fi_8860853.svg" alt="Low pressure"/>
+                                </div>
+                                <h3 class="feature-title">10 Layer Filtration</h3>
+                            </div>
+                            <p class="feature-description">Ultima Water Purifier delivers excellent performance even
+                                in low water pressure conditions.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-head">
+                                <div class="feature-icon">
+                                    <img src="/ultima_website_snippets/static/src/img/img_frame_2147224890.svg" alt="Low pressure"/>
+                                </div>
+                                <h3 class="feature-title">100 GPD Purification System</h3>
+                            </div>
+                            <p class="feature-description">Ultima Water Purifier delivers excellent performance even
+                                in low water pressure conditions.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-head">
+                                <div class="feature-icon">
+                                    <img src="/ultima_website_snippets/static/src/img/img_frame_2147224890_light_blue_900.svg" alt="Minerals"/>
+                                </div>
+                                <h3 class="feature-title">Adds Minerals and Alkaline</h3>
+                            </div>
+                            <p class="feature-description">Ultima Water Purifier delivers excellent performance even
+                                in low water pressure conditions.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-head">
+                                <div class="feature-icon">
+                                    <img src="/ultima_website_snippets/static/src/img/img_fi_5670725.svg" alt="Rust Free"/>
+                                </div>
+                                <h3 class="feature-title">Rust Free</h3>
+                            </div>
+                            <p class="feature-description">Ultima Water Purifier delivers excellent performance even
+                                in low water pressure conditions.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-head">
+                                <div class="feature-icon">
+                                    <img src="/ultima_website_snippets/static/src/img/img_fi_2930311.svg" alt="Multiple Faucets"/>
+                                </div>
+                                <h3 class="feature-title">Multiple Faucets</h3>
+                            </div>
+                            <p class="feature-description">Ultima Water Purifier delivers excellent performance even
+                                in low water pressure conditions.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-head">
+                                <div class="feature-icon">
+                                    <img src="/ultima_website_snippets/static/src/img/img_fi_9916074.svg" alt="Electricity Efficient"/>
+                                </div>
+                                <h3 class="feature-title">Electricity Efficient</h3>
+                            </div>
+                            <p class="feature-description">Ultima Water Purifier delivers excellent performance even
+                                in low water pressure conditions.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-head">
+                                <div class="feature-icon">
+                                    <img src="/ultima_website_snippets/static/src/img/img_fi_5655915.svg" alt="2 years warranty"/>
+                                </div>
+                                <h3 class="feature-title">2 years warranty</h3>
+                            </div>
+                            <p class="feature-description">Ultima Water Purifier delivers excellent performance even
+                                in low water pressure conditions.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-head">
+                                <div class="feature-icon">
+                                    <img src="/ultima_website_snippets/static/src/img/img_fi_10445485.svg" alt="Regular Service"/>
+                                </div>
+                                <h3 class="feature-title">Regular Service Support</h3>
+                            </div>
+                            <p class="feature-description">Ultima Water Purifier delivers excellent performance even
+                                in low water pressure conditions.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-head">
+                                <div class="feature-icon">
+                                    <img src="/ultima_website_snippets/static/src/img/img_frame_2147224890_light_blue_900_60x60.svg" alt="Best Quality"/>
+                                </div>
+                                <h3 class="feature-title">Best Quality Kits</h3>
+                            </div>
+                            <p class="feature-description">Ultima Water Purifier delivers excellent performance even
+                                in low water pressure conditions.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-head">
+                                <div class="feature-icon">
+                                    <img src="/ultima_website_snippets/static/src/img/img_fi_11829463.svg" alt="Cost Efficient"/>
+                                </div>
+                                <h3 class="feature-title">Cost Efficient Servicing</h3>
+                            </div>
+                            <p class="feature-description">Ultima Water Purifier delivers excellent performance even
+                                in low water pressure conditions.
+                            </p>
+                        </div>
+                    </div>
+                    <div/>
+
+<!--                    <div style="text-align: center; margin-top: 40px;">-->
+<!--                        <a class="cta-button" href="#">Check-out our products</a>-->
+<!--                    </div>-->
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

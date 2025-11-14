@@ -1,0 +1,93 @@
+/*.ult_shop_promo_wrapper .promo-section {
+    padding: 0 16px;
+    margin: 0px 60px;
+}*/
+
+.ult_shop_promo_wrapper .promo-card {
+    background: linear-gradient(136deg, #142591 0%, #04030a 100%);
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.ult_shop_promo_wrapper .promo-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.ult_shop_promo_wrapper .promo-content h3 {
+    font-size: 32px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    line-height: 59px;
+    color: #f5ffb7;
+    text-transform: capitalize;
+    margin-bottom: 6px;
+}
+
+.ult_shop_promo_wrapper .promo-content p {
+    font-size: 16px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    line-height: 30px;
+    color: #ffffff;
+    margin-bottom: 24px;
+}
+
+.ult_shop_promo_wrapper .promo-btn {
+    padding: 12px 34px;
+    background: linear-gradient(154deg, #0073e6 0%, #63b1ff 100%);
+    border: none;
+    border-radius: 24px;
+    color: #f8f9ff;
+    font-size: 16px;
+    font-family: 'Inter Tight', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0px 6px 21px rgba(17, 123, 229, 0.28);
+    transition: all 0.3s ease;
+    align-self: flex-start;
+}
+
+.ult_shop_promo_wrapper .promo-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 8px 25px rgba(17, 123, 229, 0.4);
+}
+
+@media (min-width: 640px) {
+    .ult_shop_promo_wrapper .promo-card {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .ult_shop_promo_wrapper .promo-image {
+        width: 40%;
+        height: 300px;
+    }
+}
+
+@media (min-width: 768px) {
+    /*.ult_shop_promo_wrapper .promo-section {
+        padding: 0 72px;
+    }*/
+
+    .ult_shop_promo_wrapper .promo-content h3 {
+        font-size: 48px;
+    }
+
+    .ult_shop_promo_wrapper .promo-content p {
+        font-size: 20px;
+    }
+}
+
+/*
+@media (max-width: 768px) {
+    .ult_shop_promo_wrapper .promo-section {
+        padding: 0 16px;
+        margin: 0px 20px;
+    }
+}*/

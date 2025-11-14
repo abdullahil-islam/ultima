@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <template id="s_ultima_shop_promo" name="ULTIMA Shop Promo">
+        <section class="ult_shop_promo_wrapper o_snippet_body mb-4 mt64">
+            <div class="container">
+                <div class="promo-section">
+                    <div class="container promo-card">
+                        <img src="/ultima_website_snippets/static/src/img/img_rectangle_34624778.png" alt="Promo" class="promo-image" />
+                        <div class="promo-content">
+                            <h3>Grab up to 42% off</h3>
+                            <p>Eid Offer on Ultima Elite RO is Live!<br />Enjoy special pricing until April 20th — previously priced at 72,000, now available for just 41,900!</p>
+                            <a href="#" class="promo-btn">View offer</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

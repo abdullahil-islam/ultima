@@ -1,0 +1,47 @@
+# -*- coding: utf-8 -*-
+{
+    'name': 'ULTIMA Website Snippets',
+    'version': '1.0',
+    'summary': 'Custom website snippets for ULTIMA website Pages',
+    'category': 'Website',
+    'author': 'Abdullahil Islam',
+    'depends': ['website_sale', 'stock', 'product', 'web_editor', 'website_blog'],
+    'data': [
+        'views/snippet_templates/snippet_ultima_header.xml',
+        'views/snippet_templates/home_page_hero.xml',
+        'views/snippet_templates/home_page_features.xml',
+        'views/snippet_templates/home_page_products.xml',
+        'views/snippet_templates/home_page_work_process.xml',
+        'views/snippet_templates/home_page_comparison.xml',
+        'views/snippet_templates/home_page_water_safety.xml',
+        'views/snippet_templates/home_page_water_quality.xml',
+        'views/snippet_templates/home_page_water_test.xml',
+        'views/snippet_templates/home_page_testimonials.xml',
+        'views/snippet_templates/home_page_clients.xml',
+        'views/snippet_templates/home_page_consultation.xml',
+        'views/snippet_templates/home_page_giants.xml',
+        'views/snippet_templates/shop_page_inherit.xml',
+        'views/snippet_templates/shop_page_hero.xml',
+        'views/snippet_templates/shop_page_promo.xml',
+        'views/snippet_templates/shop_page_accordion.xml',
+        'views/snippet_templates/product_page_description.xml',
+        'views/snippet_templates/website_blog_post.xml',
+        # 'views/snippet_templates/alternative_product_view.xml',
+
+        'views/product_views.xml',
+        'views/website_views.xml',
+        'views/blog_templates.xml',
+        'views/snippets.xml',
+    ],
+    'assets': {
+        'web.assets_frontend': [
+            'ultima_website_snippets/static/src/css/**/*.css',
+            'ultima_website_snippets/static/src/css/**/*.scss',
+            # 'ultima_website_snippets/static/src/css/product_description_section.css',
+            'ultima_website_snippets/static/src/js/snippets/*.js',
+        ]
+    },
+    'installable': True,
+    'application': False,
+    'license': 'OEEL-1',
+}

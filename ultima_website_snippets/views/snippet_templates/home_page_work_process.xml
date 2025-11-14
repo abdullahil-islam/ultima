@@ -1,0 +1,48 @@
+<odoo>
+    <template id="s_ultima_home_work_process" name="ULTIMA Work Process">
+        <section class="ult_home_work_process_wrapper o_snippet_body">
+            <div class="work-process">
+                <div class="container">
+                    <div class="section-header">
+                        <div class="section-line"></div>
+                        <h2 class="section-header-title">How do we work?</h2>
+                    </div>
+
+                    <div class="process-grid">
+                        <div class="process-card"
+                             style="background-image: url('/ultima_website_snippets/static/src/img/img_0x0.png');">
+                            <a href="#" class="process-overlay">
+                                <h3 class="process-title">Water testing in our lab</h3>
+                                <p class="process-description">Comprehensive analysis to ensure water quality meets the highest standards</p>
+                            </a>
+                        </div>
+
+                        <div class="process-card"
+                             style="background-image: url('/ultima_website_snippets/static/src/img/img_2.png');">
+                            <a href="#" class="process-overlay">
+                                <h3 class="process-title">Customized water treatment solution</h3>
+                                <p class="process-description">Comprehensive analysis to ensure water quality meets the highest standards</p>
+                            </a>
+                        </div>
+
+                        <div class="process-card"
+                             style="background-image: url('/ultima_website_snippets/static/src/img/img_3.png');">
+                            <a href="#" class="process-overlay">
+                                <h3 class="process-title">After Installation maintenance</h3>
+                                <p class="process-description">Comprehensive analysis to ensure water quality meets the highest standards</p>
+                            </a>
+                        </div>
+
+                        <div class="process-card"
+                             style="background-image: url('/ultima_website_snippets/static/src/img/img_4.png');">
+                            <a href="#" class="process-overlay">
+                                <h3 class="process-title">Consultancy and support</h3>
+                                <p class="process-description">Comprehensive analysis to ensure water quality meets the highest standards</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

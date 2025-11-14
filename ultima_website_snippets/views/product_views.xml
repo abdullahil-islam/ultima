@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <!-- Inherit Form View to Modify it -->
+    <record id="product_form_inherit" model="ir.ui.view">
+        <field name="name">product_form_inherit</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+
+            <xpath expr="//field[@name='categ_id']" position="after">
+                <field name="feature_01"/>
+                <field name="feature_02"/>
+                <field name="feature_03"/>
+                <field name="feature_04"/>
+            </xpath>
+
+        </field>
+    </record>
+</odoo>

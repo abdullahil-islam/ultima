@@ -1,0 +1,172 @@
+<odoo>
+    <template id="s_ultima_home_comparison" name="ULTIMA Comparison">
+        <section class="ult_home_comparison_wrapper o_snippet_body">
+            <div class="comparison">
+                <div class="container">
+                    <div class="comparison-intro">
+                        <h2 class="ult-section-title centered">See The Comparison</h2>
+                        <h2 class="ult-section-heading waves">Why ULTIMA is The Best</h2>
+<!--                        <img src="/ultima_website_snippets/static/src/img/img_why_ultima_is_the.png"-->
+<!--                             alt="Why ULTIMA is The Best" style="width: 100%; max-width: 776px; margin: 24px 0;"/>-->
+                        <p class="comparison-description">Ultima RO delivers superior purification, advanced technology,
+                            and long-lasting performance, making it better than other RO systems, gravity filters, and
+                            boiled water.
+                        </p>
+                    </div>
+
+                    <div>
+                        <table class="comparison-table table">
+                            <thead>
+                                <tr>
+                                    <th class="header-cell"></th>
+                                    <th class="header-cell ultima">
+                                        <img
+                                                src="/ultima_website_snippets/static/src/img/img_layer_1_teal_700.svg"
+                                                alt="ULTIMA"
+                                                class="header-icon"
+                                        />
+                                        ULTIMA
+                                    </th>
+                                    <th class="header-cell">
+                                        <img
+                                                src="/ultima_website_snippets/static/src/img/img_frame_blue_gray_400.svg"
+                                                alt="Regular RO"
+                                                class="header-icon"
+                                        />
+                                        Regular RO Filter
+                                    </th>
+                                    <th class="header-cell">
+                                        <img
+                                                src="/ultima_website_snippets/static/src/img/img_fi_6724029.svg"
+                                                alt="Gravity Filter"
+                                                class="header-icon"
+                                        />
+                                        Gravity Filter
+                                    </th>
+                                    <th class="header-cell">
+                                        <img
+                                                src="/ultima_website_snippets/static/src/img/img_fi_7780787.svg"
+                                                alt="Boiled Water"
+                                                class="header-icon"
+                                        />
+                                        Boiled Water
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="table-row">
+                                    <td class="feature-name">Chemical Free Filtration</td>
+                                    <td class="table-cell">
+                                        <img class="check-icon" src="/ultima_website_snippets/static/src/img/img_check_icon.svg"
+                                             alt="Check"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="check-icon" src="/ultima_website_snippets/static/src/img/img_check_icon.svg"
+                                             alt="Check"/>
+                                    </td>
+                                    <td class="table-cell ">
+                                        <img class="cross-icon" src="/ultima_website_snippets/static/src/img/img_cross_icon.svg" alt="Cross"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="check-icon" src="/ultima_website_snippets/static/src/img/img_check_icon.svg"
+                                             alt="Check"/>
+                                    </td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td class="feature-name">Kill Germs</td>
+                                    <td class="table-cell">
+                                        <img class="check-icon" src="/ultima_website_snippets/static/src/img/img_check_icon.svg"
+                                             alt="Check"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="check-icon" src="/ultima_website_snippets/static/src/img/img_check_icon.svg"
+                                             alt="Check"/>
+                                    </td>
+                                    <td class="table-cell ">
+                                        <img class="cross-icon" src="/ultima_website_snippets/static/src/img/img_cross_icon.svg" alt="Cross"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="check-icon" src="/ultima_website_snippets/static/src/img/img_check_icon.svg"
+                                             alt="Check"/>
+                                    </td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td class="feature-name">Remove Heavy metal</td>
+                                    <td class="table-cell">
+                                        <img class="check-icon" src="/ultima_website_snippets/static/src/img/img_check_icon.svg"
+                                             alt="Check"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="check-icon" src="/ultima_website_snippets/static/src/img/img_check_icon.svg"
+                                             alt="Check"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="cross-icon" src="/ultima_website_snippets/static/src/img/img_cross_icon.svg" alt="Cross"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="cross-icon" src="/ultima_website_snippets/static/src/img/img_cross_icon.svg" alt="Cross"/>
+                                    </td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td class="feature-name">Test Driven Solution</td>
+                                    <td class="table-cell">
+                                        <img class="check-icon" src="/ultima_website_snippets/static/src/img/img_check_icon.svg"
+                                             alt="Check"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="partial-icon" src="/ultima_website_snippets/static/src/img/img_warning_icon.svg" alt="Warning"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="cross-icon" src="/ultima_website_snippets/static/src/img/img_cross_icon.svg" alt="Cross"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="cross-icon" src="/ultima_website_snippets/static/src/img/img_cross_icon.svg" alt="Cross"/>
+                                    </td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td class="feature-name">Up to 10 Layers Purification</td>
+                                    <td class="table-cell">
+                                        <img class="check-icon" src="/ultima_website_snippets/static/src/img/img_check_icon.svg"
+                                             alt="Check"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="partial-icon" src="/ultima_website_snippets/static/src/img/img_warning_icon.svg" alt="Warning"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="cross-icon" src="/ultima_website_snippets/static/src/img/img_cross_icon.svg" alt="Cross"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="cross-icon" src="/ultima_website_snippets/static/src/img/img_cross_icon.svg" alt="Cross"/>
+                                    </td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td class="feature-name">Additional Minerals and Alkaline</td>
+                                    <td class="table-cell">
+                                        <img class="check-icon" src="/ultima_website_snippets/static/src/img/img_check_icon.svg"
+                                             alt="Check"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="cross-icon" src="/ultima_website_snippets/static/src/img/img_cross_icon.svg"
+                                             alt="Cross"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="cross-icon" src="/ultima_website_snippets/static/src/img/img_cross_icon.svg" alt="Cross"/>
+                                    </td>
+                                    <td class="table-cell">
+                                        <img class="partial-icon" src="/ultima_website_snippets/static/src/img/img_warning_icon.svg" alt="Warning"/>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 36px;">
+                        <span style="font-size: 14px; color: #505f79; margin-right: 16px;">Waiting for what?</span>
+                        <span/>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

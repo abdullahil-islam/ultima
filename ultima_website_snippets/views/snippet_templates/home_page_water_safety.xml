@@ -1,0 +1,180 @@
+<odoo>
+    <template id="s_ultima_home_water_safety" name="ULTIMA Water Safety">
+        <section class="ult_home_water_safety_wrapper o_snippet_body">
+            <div class="water-safety">
+                <div class="container">
+                    <div class="water-safety-intro">
+                        <h2 class="ult-section-title centered">Why Drink Half-Safe Water</h2>
+                        <h2 class="ult-section-heading waves">When You Deserve The Best?</h2>
+                        <p class="comparison-description">WHO (World Health Organization) Reveals, Unsafe Water Drives
+                            80% of Diseases and Destroys 50% of Young Lives
+                        </p>
+                    </div>
+
+                    <div id="waterSafetyCarousel" class="carousel slide ult_home_testimonials_wrapper" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+
+                            <!-- Slide 1 -->
+                            <div class="carousel-item active">
+                                <div class="safety-wrapper container">
+                                    <div class="safety-bg">
+                                        <div class="container-flex">
+                                            <img id="element_1"
+                                                 src="/ultima_website_snippets/static/src/img/img_frame_1000008202.png"
+                                                 alt="Water Testing"
+                                            />
+                                            <div id="element_2">
+                                                <div>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_frame_black_900.svg" alt="Icon" style="position: absolute; left: 33px; top: -77px;" loading="lazy"/>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_1.svg" alt="Quote" style="position: absolute; right: 9.813px; top: -46px;" loading="lazy"/>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_frame_black_900_132x132.svg" alt="Quote" style="position: absolute; right: 146.725px; bottom: -88.276px;" loading="lazy"/>
+                                                </div>
+                                                <div class="text-content">
+                                                    <p>
+                                                        Boiling kills bacteria, viruses, and parasites. It doesn't remove heavy
+                                                        metals;
+                                                        rather concentrates them.
+                                                    </p>
+                                                    <a src="#" class="border border-2 border-light btn fw-bold px-4 py-3 rounded-circle text-white">Learn More</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2 -->
+                            <div class="carousel-item">
+                                <div class="safety-wrapper container">
+                                    <div class="safety-bg">
+                                        <div class="container-flex">
+                                            <img id="element_1"
+                                                 src="/ultima_website_snippets/static/src/img/img_frame_1000008202.png"
+                                                 alt="Water Testing"
+                                            />
+                                            <div id="element_2">
+                                                <div>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_frame_black_900.svg" alt="Icon" style="position: absolute; left: 33px; top: -77px;" loading="lazy"/>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_1.svg" alt="Quote" style="position: absolute; right: 9.813px; top: -46px;" loading="lazy"/>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_frame_black_900_132x132.svg" alt="Quote" style="position: absolute; right: 146.725px; bottom: -88.276px;" loading="lazy"/>
+                                                </div>
+                                                <div class="text-content">
+                                                    <p>
+                                                        Boiling kills bacteria, viruses, and parasites. It doesn't remove heavy
+                                                        metals;
+                                                        rather concentrates them.
+                                                    </p>
+                                                    <a src="#" class="border border-2 border-light btn fw-bold px-4 py-3 rounded-circle text-white">Learn More</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 3 -->
+                            <div class="carousel-item">
+                                <div class="safety-wrapper container">
+                                    <div class="safety-bg">
+                                        <div class="container-flex">
+                                            <img id="element_1"
+                                                 src="/ultima_website_snippets/static/src/img/img_frame_1000008202.png"
+                                                 alt="Water Testing"
+                                            />
+                                            <div id="element_2">
+                                                <div>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_frame_black_900.svg" alt="Icon" style="position: absolute; left: 33px; top: -77px;" loading="lazy"/>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_1.svg" alt="Quote" style="position: absolute; right: 9.813px; top: -46px;" loading="lazy"/>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_frame_black_900_132x132.svg" alt="Quote" style="position: absolute; right: 146.725px; bottom: -88.276px;" loading="lazy"/>
+                                                </div>
+                                                <div class="text-content">
+                                                    <p>
+                                                        Boiling kills bacteria, viruses, and parasites. It doesn't remove heavy
+                                                        metals;
+                                                        rather concentrates them.
+                                                    </p>
+                                                </div>
+                                                <a src="#" class="border border-2 border-light btn fw-bold px-4 py-3 rounded-circle text-white">Learn More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 4 -->
+                            <div class="carousel-item">
+                                <div class="safety-wrapper container">
+                                    <div class="safety-bg">
+                                        <div class="container-flex">
+                                            <img id="element_1"
+                                                 src="/ultima_website_snippets/static/src/img/img_frame_1000008202.png"
+                                                 alt="Water Testing"
+                                            />
+                                            <div id="element_2">
+                                                <div>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_frame_black_900.svg" alt="Icon" style="position: absolute; left: 33px; top: -77px;" loading="lazy"/>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_1.svg" alt="Quote" style="position: absolute; right: 9.813px; top: -46px;" loading="lazy"/>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_frame_black_900_132x132.svg" alt="Quote" style="position: absolute; right: 146.725px; bottom: -88.276px;" loading="lazy"/>
+                                                </div>
+                                                <div class="text-content">
+                                                    <p>
+                                                        Boiling kills bacteria, viruses, and parasites. It doesn't remove heavy
+                                                        metals;
+                                                        rather concentrates them.
+                                                    </p>
+                                                    <a src="#" class="border border-2 border-light btn fw-bold px-4 py-3 rounded-circle text-white">Learn More</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 5 -->
+                            <div class="carousel-item">
+                                <div class="safety-wrapper container">
+                                    <div class="safety-bg">
+                                        <div class="container-flex">
+                                            <img id="element_1"
+                                                 src="/ultima_website_snippets/static/src/img/img_frame_1000008202.png"
+                                                 alt="Water Testing"
+                                            />
+                                            <div id="element_2">
+                                                <div>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_frame_black_900.svg" alt="Icon" style="position: absolute; left: 33px; top: -77px;" loading="lazy"/>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_1.svg" alt="Quote" style="position: absolute; right: 9.813px; top: -46px;" loading="lazy"/>
+                                                    <img src="/ultima_website_snippets/static/src/img/img_frame_black_900_132x132.svg" alt="Quote" style="position: absolute; right: 146.725px; bottom: -88.276px;" loading="lazy"/>
+                                                </div>
+                                                <div class="text-content">
+                                                    <p>
+                                                        Boiling kills bacteria, viruses, and parasites. It doesn't remove heavy
+                                                        metals;
+                                                        rather concentrates them.
+                                                    </p>
+                                                    <a src="#" class="border border-2 border-light btn fw-bold px-4 py-3 rounded-circle text-white">Learn More</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="safety-bottom">
+                        <div class="safety_bottom-text">
+                            Live with ultima, save your family
+                        </div>
+                        <div class="slider-controls" id="water-safety-controls">
+                            <button class="slider-btn prev" type="button" data-bs-target="#waterSafetyCarousel" data-bs-slide="prev">
+                                <i class="fa fa-chevron-left"></i>
+                            </button>
+                            <button class="slider-btn next" type="button" data-bs-target="#waterSafetyCarousel" data-bs-slide="next">
+                                <i class="fa fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

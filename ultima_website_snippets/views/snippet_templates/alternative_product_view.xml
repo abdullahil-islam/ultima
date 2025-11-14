@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <template id="alternative_products_ultima" inherit_id="website_sale.alternative_products">
+        <xpath expr="//div[@class='css_non_editable_mode_hidden']" position="before">
+            
+        </xpath>
+    </template>
+
+    
+</odoo>

@@ -1,0 +1,207 @@
+
+
+/* Tabs Header */
+.ult-tabs-header {
+    border-radius: 5px;
+    border-bottom: 1px solid #E5E7EB;
+    /* margin-bottom: 20px; */
+    background: #F8F9FF;
+}
+.ult-tabs-header .nav-link {
+    color: #6B7280;
+    font-weight: 500;
+    font-size: 15px;
+    border: none;
+    margin-right: 20px;
+    padding: 10px 0;
+    position: relative;
+    background: #F8F9FF;
+}
+
+/* Intro paragraph */
+.ult-intro p {
+    font-size: 15px;
+    color: #374151;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Section Titles */
+
+
+/* Feature List */
+/* .ult-feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px 0;
+}
+.ult-feature-list .feature {
+    margin-bottom: 15px;
+}
+.ult-feature-list .title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #111827;
+}
+.ult-feature-list .desc {
+    font-size: 14px;
+    color: #6B7280;
+} */
+
+/* ==== Reviews Section ==== */
+.ult-rev-heading-wrap {
+    margin-bottom: 2px;
+}
+.ult-rev-heading {
+    background: #F8F9FF;
+}
+.col-lg-4 {
+    background: #F8F9FF;
+    border-radius: 5px;
+}
+/* Review Item */
+.ult-rev-item {
+    /* margin-bottom: 20px; */
+    background: #F8F9FF;
+}
+.ult-rev-row {
+    display: flex;
+    align-items: flex-start;
+}
+.ult-rev-main {
+    flex: 1;
+}
+
+.ult-rev-stars {
+    display: flex;
+    gap: 2px;
+    font-size: 20px;
+    line-height: 1;
+}
+
+/* Full star */
+.ult-rev-stars .star {
+    color: #FBBF24; /* yellow */
+}
+
+/* Empty star */
+/* .ult-rev-stars .star.empty {
+    color: #E5E7EB; 
+} */
+
+/* Half star */
+.ult-rev-stars .star.half {
+    position: relative;
+    color: #E5E7EB; /* empty base */
+}
+.ult-rev-text {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.5;
+}
+.ult-rev-sep {
+    border: none;
+    border-bottom: 1px solid #E5E7EB;
+    margin: 15px 0;
+}
+
+/* Premium Features Wrapper */
+.ult-features {
+    margin-top: 1rem;
+}
+
+/* Premium Features Title (no indent) */
+.ult-features .ult-section-title {
+    margin-bottom: 0.75rem;
+    padding-left: 0;   /* keep aligned to left */
+}
+
+/* Premium Features List (indented like a tab) */
+.ult-feature-list {
+    list-style: none;   /* custom bullets */
+    margin: 0;
+    padding-left: 2rem; /* 👈 this creates tab-like indentation */
+}
+
+/* Each feature item */
+.ult-feature-list .feature {
+    margin-bottom: 16px;
+    padding-left: 1.5rem; /* space for bullet */
+    position: relative;
+    /* color: #111827; */
+}
+
+/* Custom bullet */
+.ult-feature-list .feature::before {
+    content: "●";          /* or "●" */
+    position: absolute;
+    left: 0;
+    top: 0.25rem;
+    color: #000;
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding-left: 3rem;
+}
+
+/* Title + description */
+.ult-feature-list .title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #111827;
+    padding-left: 3rem;
+}
+
+.ult-feature-list .desc {
+    font-size: 14px;
+    color: #6B7280;
+    margin-left: 0;
+    padding-left: 3rem;
+}
+
+/* Technical Specifications */
+.ult-specs {
+    margin-top: 2rem;
+}
+
+/* List style */
+.ult-spec-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.ult-spec-list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 16px; /* more space below each item */
+    font-size: 15px;
+    color: #111827;
+    padding-left: 3rem; /* indent whole line */
+}
+
+/* Label (left side) */
+.ult-spec-list .label {
+    font-weight: 600;
+    color: #505F79;
+    min-width: 160px; /* fixed width for alignment */
+    display: inline-block;
+    
+}
+
+/* Colon style between label and value */
+.ult-spec-list .value::before {
+    content: ":";
+    margin-left: 4px;  /* space after label text */
+    color: #6B7280;
+    padding-left: 3rem;
+    padding-right: 1rem;
+}
+
+/* Value (right side) */
+.ult-spec-list .value {
+    color: #505F79;
+    font-weight: 400;
+    padding-left: 2rem;
+    flex: 1; /* take remaining space */
+    /* Optional: add a tiny padding-left if needed */
+}

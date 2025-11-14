@@ -1,0 +1,103 @@
+/* Products List Section */
+.prod-list-img {
+    margin: 10px auto;
+    max-width: 450px;
+}
+
+.o_wsale_product_grid_wrapper .ult-product-card {
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+    height: 400px;
+}
+
+.o_wsale_product_grid_wrapper .ult-product-overlay {
+    background-color: rgba(4, 21, 50, 0.62);
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    padding: 16px 24px;
+}
+
+.o_wsale_product_grid_wrapper .ult-product-overlay .ult-product-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    font-size: 16px;
+    font-weight: 900;
+    color: #ffffff;
+    margin-top: 10px;
+    margin-bottom: 6px;
+}
+
+.o_wsale_product_grid_wrapper .ult-product-overlay .ult-product-details .dot {
+    width: 10px;
+    height: 10px;
+    background: #eeff89; /* Light green */
+    border-radius: 50%;
+}
+
+.o_wsale_product_grid_wrapper .ult-product-overlay .ult-product-guarantee {
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 900;
+}
+
+.o_wsale_product_grid_wrapper .ult-product-name {
+    font-size: 26px;
+    font-weight: 600;
+    color: #ffffff;
+    line-height: 32px;
+    margin-bottom: 16px;
+}
+
+.o_wsale_product_grid_wrapper .ult-product-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.o_wsale_product_grid_wrapper .ult-product-price {
+    font-size: 20px;
+    font-weight: 800;
+    color: #eeff89;
+    line-height: 25px;
+}
+
+.o_wsale_product_grid_wrapper .ult-product-price .oe_currency_value {
+    font-weight: 800;
+}
+
+.o_wsale_product_grid_wrapper .ult-buy-button {
+    background: none;
+    border: 1px solid #ffffff;
+    border-radius: 24px;
+    color: #ffffff;
+    padding: 12px 34px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.o_wsale_product_grid_wrapper .ult-buy-button:hover {
+    background: #fff;
+    color: #2d3748;
+    font-weight: 900;
+}
+
+.o_wsale_product_grid_wrapper .ult-product-info {
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity 0.6s ease, max-height 0.6s ease, transform 0.6s ease;
+}
+
+.o_wsale_product_grid_wrapper .ult-product-card:hover .ult-product-info {
+    opacity: 1;
+    max-height: 200px;
+}

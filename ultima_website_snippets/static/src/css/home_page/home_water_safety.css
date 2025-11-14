@@ -1,0 +1,173 @@
+.ult_home_water_safety_wrapper .water-safety {
+    margin-top: 60px;
+    padding: 0 10px;
+}
+.ult_home_water_safety_wrapper .water-safety-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.ult_home_water_safety_wrapper .safety-wrapper {
+    position: relative;
+    margin: 0 auto;
+}
+.ult_home_water_safety_wrapper .comparison-description {
+    margin-top: 20px;
+}
+.ult_home_water_safety_wrapper .safety-bg {
+    background: linear-gradient(136deg, #161d80 0%, #060619 100%);
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0px 23px 38px rgba(0,0,0,0.04);
+    max-width: 1100px;
+    box-sizing: border-box;
+}
+
+.ult_home_water_safety_wrapper .container-flex {
+    display: flex;
+    flex-direction: column; /* Stacks vertically by default on small screens */
+    gap: 24px; /* Equivalent to gap-6 */
+    align-items: center; /* Center items when stacked */
+}
+
+.ult_home_water_safety_wrapper #element_1 {
+    width: 100%; /* Full width on small screens */
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 600px;w
+    max-height: 400px;
+}
+
+.ult_home_water_safety_wrapper #element_2 {
+    flex: 1; /* Allows it to grow and shrink */
+    width: 100%; /* Full width on small screens */
+    padding: 0; /* No horizontal padding on small screens */
+    margin-top: 24px; /* Equivalent to mt-6 */
+    box-sizing: border-box;
+}
+
+.ult_home_water_safety_wrapper .icon-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 26px;
+}
+
+.ult_home_water_safety_wrapper .icon-row img {
+    width: 70px; /* Base width for icons */
+    height: 70px; /* Base height for icons */
+}
+
+.ult_home_water_safety_wrapper .text-content p {
+    font-size: 16px; /* Base font size */
+    font-weight: 600;
+    color: #e2e8f0; /* Equivalent to text-gray-200 */
+    line-height: 1.5; /* Equivalent to leading-relaxed */
+    text-transform: capitalize;
+}
+
+.ult_home_water_safety_wrapper .slider-controls{
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.ult_home_water_safety_wrapper .slider-btn{
+    width: 48px;
+    height: 48px;
+    border-radius: 24px;
+    border: 1px solid #0073e6;
+    cursor: pointer;
+    background: none;
+    color: #0073E6;
+}
+.ult_home_water_safety_wrapper .slider-btn:hover {
+    color: #fff;
+    background: #0073E6;
+}
+.ult_home_water_safety_wrapper .safety-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 6rem;
+}
+.ult_home_water_safety_wrapper .safety_bottom-text {
+    color: #7F90AD;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 150%; /* 21px */
+    letter-spacing: 12.74px;
+    text-transform: uppercase;
+    margin-top: 30px;
+}
+
+@media (min-width: 768px) {
+    .ult_home_water_safety_wrapper .water-safety {
+        margin-top: 80px;
+        padding: 0 30px;
+    }
+    .ult_home_water_safety_wrapper .safety-bg {
+        padding: 20px; /* Equivalent to md:p-8 */
+        margin: 0px auto; /* Equivalent to md:m-5, adjusted for better desktop spacing */
+    }
+
+    .ult_home_water_safety_wrapper .container-flex {
+        flex-direction: row; /* Side-by-side on medium screens and up */
+        gap: 40px; /* Equivalent to md:gap-10 */
+    }
+
+    .ult_home_water_safety_wrapper #element_1 {
+        width: 48%; /* Equivalent to md:w-1/2 */
+        max-width: none; /* Remove max-width for flex behavior */
+    }
+
+    .ult_home_water_safety_wrapper #element_2 {
+        padding: 0 24px; /* Equivalent to md:px-6 */
+        margin-top: 0; /* Equivalent to md:mt-0 */
+        width: 52%; /* Adjusted width for the second element */
+        position: relative;
+    }
+
+    .ult_home_water_safety_wrapper .icon-row img {
+        width: 70px; /* Equivalent to md:w-28 */
+        height: 70px; /* Equivalent to md:h-28 */
+    }
+
+    .ult_home_water_safety_wrapper .text-content p {
+        font-size: 20px; /* Equivalent to md:text-2xl */
+    }
+}
+
+@media (min-width: 992px) {
+    .ult_home_water_safety_wrapper .water-safety {
+        margin-top: 100px;
+        padding: 0 60px;
+    }
+    .ult_home_water_safety_wrapper #element_1 {
+        width: 40%; /* Equivalent to lg:w-2/5 */
+    }
+
+    .ult_home_water_safety_wrapper #element_2 {
+        width: 60%; /* Equivalent to lg:w-3/5 */
+    }
+    .ult_home_water_safety_wrapper .icon-row img {
+        width: 100px; /* Base width for icons */
+        height: 100px; /* Base height for icons */
+    }
+
+    .ult_home_water_safety_wrapper .text-content p {
+        font-size: 26px; /* Equivalent to lg:text-3xl */
+    }
+}
+
+@media (max-width: 992px) {
+    .ult_home_water_safety_wrapper .safety-bottom {
+        justify-content: end;
+        padding: 0;
+    }
+    .ult_home_water_safety_wrapper .safety_bottom-text {
+        display: none;
+    }
+}

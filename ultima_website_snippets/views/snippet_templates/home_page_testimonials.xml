@@ -1,0 +1,366 @@
+<odoo>
+    <template id="s_ultima_home_testimonials" name="ULTIMA Testimonials">
+        <section class="ult_home_testimonials_wrapper o_snippet_body">
+            <div class="testimonials">
+                <div class="container">
+                    <div style="text-align: center; margin-bottom: 40px;">
+                        <h2 class="ult-section-title centered">Thousands chose health over risk</h2>
+                        <h2 class="ult-section-heading waves">Join 10,000+ smart individuals.</h2>
+                    </div>
+                    <div id="ultTestimonialCarousel" class="carousel slide ult_home_testimonials_wrapper"
+                         data-bs-ride="carousel">
+
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#ultTestimonialCarousel" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#ultTestimonialCarousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#ultTestimonialCarousel" data-bs-slide-to="2"></button>
+                            <button type="button" data-bs-target="#ultTestimonialCarousel" data-bs-slide-to="3"></button>
+                            <button type="button" data-bs-target="#ultTestimonialCarousel" data-bs-slide-to="4"></button>
+                            <button type="button" data-bs-target="#ultTestimonialCarousel" data-bs-slide-to="5"></button>
+                        </div>
+                        <!-- Carousel inner -->
+                        <div class="carousel-inner">
+
+                            <!-- Slide 1 -->
+                            <div class="carousel-item active"
+                                 data-video-url="https://www.youtube.com/watch?v=ScxzZayfiyI">
+                                <div class="container">
+                                    <div class="testimonial-card">
+                                        <!--                                        <img src="/ultima_website_snippets/static/src/img/img_frame_2147224786.png" alt="Customer"-->
+                                        <!--                                             class="testimonial-image"/>-->
+                                        <div class="testimonial-media">
+                                            <img class="testimonial-image" t-att-src="'/ultima_website_snippets/static/src/img/img_frame_2147224786.png'" t-att-alt=""/>
+                                            <!-- Button is visible only if there's a video url -->
+                                            <button class="ult-play-btn" type="button" aria-label="Play video">
+                                                <!-- optional: simple inline triangle icon; feel free to replace with your SVG -->
+                                                <span class="ult-play-icon" aria-hidden="true"></span>
+                                            </button>
+                                        </div>
+                                        <div class="testimonial-content">
+                                            <div style="margin-bottom: 40px;">
+                                                <img src="/ultima_website_snippets/static/src/img/img_fi_7720764.svg"
+                                                     alt="Quote"
+                                                     class="testimonial-quote-img"/>
+                                                <p class="testimonial-quote">ULTIMA plays a vital role in ensuring pure
+                                                    &amp; safe
+                                                    drinking water in Bangladesh. ULTIMA's Reverse Osmosis (R.O.) is an
+                                                    Ultra Modern
+                                                    Technology for water purification systems.
+                                                </p>
+                                            </div>
+
+                                            <div class="testimonial-author">
+                                                <img src="/ultima_website_snippets/static/src/img/img_rectangle_34624779.png"
+                                                     alt="Author" class="author-avatar"/>
+                                                <div class="author-info">
+                                                    <h4 class="author-name">Engr. H M Jahidul Islam</h4>
+                                                    <p class="author-title">MD, ALM Steel</p>
+                                                </div>
+                                                <div style="display: flex; align-items: center; gap: 12px;">
+                                                    <button class="slider-button prev"
+                                                            data-bs-target="#ultTestimonialCarousel"
+                                                            data-bs-slide="prev" style="width: 32px; height: 32px;">
+                                                        <img src="/ultima_website_snippets/static/src/img/img_frame_light_blue_700.svg"
+                                                             alt="Previous"/>
+                                                    </button>
+                                                    <button class="slider-button next"
+                                                            data-bs-target="#ultTestimonialCarousel"
+                                                            data-bs-slide="next" style="width: 32px; height: 32px;">
+                                                        <img src="/ultima_website_snippets/static/src/img/img_arrow_right.svg"
+                                                             alt="Next"/>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 2 -->
+                            <div class="carousel-item" data-video-url="https://www.youtube.com/watch?v=2eHqIwJUqkw">
+                                <div class="container">
+                                    <div class="testimonial-card">
+                                        <!--                                        <img src="/ultima_website_snippets/static/src/img/img_frame_2147224786.png" alt="Customer"-->
+                                        <!--                                             class="testimonial-image"/>-->
+                                        <div class="testimonial-media">
+                                            <img class="testimonial-image" t-att-src="'/ultima_website_snippets/static/src/img/img_frame_2147224786.png'" t-att-alt=""/>
+                                            <!-- Button is visible only if there's a video url -->
+                                            <button class="ult-play-btn" type="button" aria-label="Play video">
+                                                <!-- optional: simple inline triangle icon; feel free to replace with your SVG -->
+                                                <span class="ult-play-icon" aria-hidden="true"></span>
+                                            </button>
+                                        </div>
+                                        <div class="testimonial-content">
+                                            <div style="margin-bottom: 40px;">
+                                                <img src="/ultima_website_snippets/static/src/img/img_fi_7720764.svg"
+                                                     alt="Quote"
+                                                     class="testimonial-quote-img"/>
+                                                <p class="testimonial-quote">ULTIMA plays a vital role in ensuring pure
+                                                    &amp; safe
+                                                    drinking water in Bangladesh. ULTIMA's Reverse Osmosis (R.O.) is an
+                                                    Ultra Modern
+                                                    Technology for water purification systems.
+                                                </p>
+                                            </div>
+
+                                            <div class="testimonial-author">
+                                                <img src="/ultima_website_snippets/static/src/img/img_rectangle_34624779.png"
+                                                     alt="Author" class="author-avatar"/>
+                                                <div class="author-info">
+                                                    <h4 class="author-name">Engr. H M Jahidul Islam</h4>
+                                                    <p class="author-title">MD, ALM Steel</p>
+                                                </div>
+                                                <div style="display: flex; align-items: center; gap: 12px;">
+                                                    <button class="slider-button prev"
+                                                            data-bs-target="#ultTestimonialCarousel"
+                                                            data-bs-slide="prev" style="width: 32px; height: 32px;">
+                                                        <img src="/ultima_website_snippets/static/src/img/img_frame_light_blue_700.svg"
+                                                             alt="Previous"/>
+                                                    </button>
+                                                    <button class="slider-button next"
+                                                            data-bs-target="#ultTestimonialCarousel"
+                                                            data-bs-slide="next" style="width: 32px; height: 32px;">
+                                                        <img src="/ultima_website_snippets/static/src/img/img_arrow_right.svg"
+                                                             alt="Next"/>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 3 -->
+                            <div class="carousel-item" data-video-url="https://www.youtube.com/watch?v=vflWLItnwfA">
+                                <div class="container">
+                                    <div class="testimonial-card">
+                                        <!--                                        <img src="/ultima_website_snippets/static/src/img/img_frame_2147224786.png" alt="Customer"-->
+                                        <!--                                             class="testimonial-image"/>-->
+                                        <div class="testimonial-media">
+                                            <img class="testimonial-image" t-att-src="'/ultima_website_snippets/static/src/img/img_frame_2147224786.png'" t-att-alt=""/>
+                                            <!-- Button is visible only if there's a video url -->
+                                            <button class="ult-play-btn" type="button" aria-label="Play video">
+                                                <!-- optional: simple inline triangle icon; feel free to replace with your SVG -->
+                                                <span class="ult-play-icon" aria-hidden="true"></span>
+                                            </button>
+                                        </div>
+                                        <div class="testimonial-content">
+                                            <div style="margin-bottom: 40px;">
+                                                <img src="/ultima_website_snippets/static/src/img/img_fi_7720764.svg"
+                                                     alt="Quote"
+                                                     class="testimonial-quote-img"/>
+                                                <p class="testimonial-quote">ULTIMA plays a vital role in ensuring pure
+                                                    &amp; safe
+                                                    drinking water in Bangladesh. ULTIMA's Reverse Osmosis (R.O.) is an
+                                                    Ultra Modern
+                                                    Technology for water purification systems.
+                                                </p>
+                                            </div>
+
+                                            <div class="testimonial-author">
+                                                <img src="/ultima_website_snippets/static/src/img/img_rectangle_34624779.png"
+                                                     alt="Author" class="author-avatar"/>
+                                                <div class="author-info">
+                                                    <h4 class="author-name">Engr. H M Jahidul Islam</h4>
+                                                    <p class="author-title">MD, ALM Steel</p>
+                                                </div>
+                                                <div style="display: flex; align-items: center; gap: 12px;">
+                                                    <button class="slider-button prev"
+                                                            data-bs-target="#ultTestimonialCarousel"
+                                                            data-bs-slide="prev" style="width: 32px; height: 32px;">
+                                                        <img src="/ultima_website_snippets/static/src/img/img_frame_light_blue_700.svg"
+                                                             alt="Previous"/>
+                                                    </button>
+                                                    <button class="slider-button next"
+                                                            data-bs-target="#ultTestimonialCarousel"
+                                                            data-bs-slide="next" style="width: 32px; height: 32px;">
+                                                        <img src="/ultima_website_snippets/static/src/img/img_arrow_right.svg"
+                                                             alt="Next"/>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 4 -->
+                            <div class="carousel-item" data-video-url="https://www.youtube.com/watch?v=vflWLItnwfA">
+                                <div class="container">
+                                    <div class="testimonial-card">
+                                        <!--                                        <img src="/ultima_website_snippets/static/src/img/img_frame_2147224786.png" alt="Customer"-->
+                                        <!--                                             class="testimonial-image"/>-->
+                                        <div class="testimonial-media">
+                                            <img class="testimonial-image" t-att-src="'/ultima_website_snippets/static/src/img/img_frame_2147224786.png'" t-att-alt=""/>
+                                            <!-- Button is visible only if there's a video url -->
+                                            <button class="ult-play-btn" type="button" aria-label="Play video">
+                                                <!-- optional: simple inline triangle icon; feel free to replace with your SVG -->
+                                                <span class="ult-play-icon" aria-hidden="true"></span>
+                                            </button>
+                                        </div>
+                                        <div class="testimonial-content">
+                                            <div style="margin-bottom: 40px;">
+                                                <img src="/ultima_website_snippets/static/src/img/img_fi_7720764.svg"
+                                                     alt="Quote"
+                                                     class="testimonial-quote-img"/>
+                                                <p class="testimonial-quote">ULTIMA plays a vital role in ensuring pure
+                                                    &amp; safe
+                                                    drinking water in Bangladesh. ULTIMA's Reverse Osmosis (R.O.) is an
+                                                    Ultra Modern
+                                                    Technology for water purification systems.
+                                                </p>
+                                            </div>
+
+                                            <div class="testimonial-author">
+                                                <img src="/ultima_website_snippets/static/src/img/img_rectangle_34624779.png"
+                                                     alt="Author" class="author-avatar"/>
+                                                <div class="author-info">
+                                                    <h4 class="author-name">Engr. H M Jahidul Islam</h4>
+                                                    <p class="author-title">MD, ALM Steel</p>
+                                                </div>
+                                                <div style="display: flex; align-items: center; gap: 12px;">
+                                                    <button class="slider-button prev"
+                                                            data-bs-target="#ultTestimonialCarousel"
+                                                            data-bs-slide="prev" style="width: 32px; height: 32px;">
+                                                        <img src="/ultima_website_snippets/static/src/img/img_frame_light_blue_700.svg"
+                                                             alt="Previous"/>
+                                                    </button>
+                                                    <button class="slider-button next"
+                                                            data-bs-target="#ultTestimonialCarousel"
+                                                            data-bs-slide="next" style="width: 32px; height: 32px;">
+                                                        <img src="/ultima_website_snippets/static/src/img/img_arrow_right.svg"
+                                                             alt="Next"/>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 5 -->
+                            <div class="carousel-item" data-video-url="https://www.youtube.com/watch?v=vflWLItnwfA">
+                                <div class="container">
+                                    <div class="testimonial-card">
+                                        <!--                                        <img src="/ultima_website_snippets/static/src/img/img_frame_2147224786.png" alt="Customer"-->
+                                        <!--                                             class="testimonial-image"/>-->
+                                        <div class="testimonial-media">
+                                            <img class="testimonial-image" t-att-src="'/ultima_website_snippets/static/src/img/img_frame_2147224786.png'" t-att-alt=""/>
+                                            <!-- Button is visible only if there's a video url -->
+                                            <button class="ult-play-btn" type="button" aria-label="Play video">
+                                                <!-- optional: simple inline triangle icon; feel free to replace with your SVG -->
+                                                <span class="ult-play-icon" aria-hidden="true"></span>
+                                            </button>
+                                        </div>
+                                        <div class="testimonial-content">
+                                            <div style="margin-bottom: 40px;">
+                                                <img src="/ultima_website_snippets/static/src/img/img_fi_7720764.svg"
+                                                     alt="Quote"
+                                                     class="testimonial-quote-img"/>
+                                                <p class="testimonial-quote">ULTIMA plays a vital role in ensuring pure
+                                                    &amp; safe
+                                                    drinking water in Bangladesh. ULTIMA's Reverse Osmosis (R.O.) is an
+                                                    Ultra Modern
+                                                    Technology for water purification systems.
+                                                </p>
+                                            </div>
+
+                                            <div class="testimonial-author">
+                                                <img src="/ultima_website_snippets/static/src/img/img_rectangle_34624779.png"
+                                                     alt="Author" class="author-avatar"/>
+                                                <div class="author-info">
+                                                    <h4 class="author-name">Engr. H M Jahidul Islam</h4>
+                                                    <p class="author-title">MD, ALM Steel</p>
+                                                </div>
+                                                <div style="display: flex; align-items: center; gap: 12px;">
+                                                    <button class="slider-button prev"
+                                                            data-bs-target="#ultTestimonialCarousel"
+                                                            data-bs-slide="prev" style="width: 32px; height: 32px;">
+                                                        <img src="/ultima_website_snippets/static/src/img/img_frame_light_blue_700.svg"
+                                                             alt="Previous"/>
+                                                    </button>
+                                                    <button class="slider-button next"
+                                                            data-bs-target="#ultTestimonialCarousel"
+                                                            data-bs-slide="next" style="width: 32px; height: 32px;">
+                                                        <img src="/ultima_website_snippets/static/src/img/img_arrow_right.svg"
+                                                             alt="Next"/>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 6 -->
+                            <div class="carousel-item" data-video-url="https://www.youtube.com/watch?v=vflWLItnwfA">
+                                <div class="container">
+                                    <div class="testimonial-card">
+                                        <!--                                        <img src="/ultima_website_snippets/static/src/img/img_frame_2147224786.png" alt="Customer"-->
+                                        <!--                                             class="testimonial-image"/>-->
+                                        <div class="testimonial-media">
+                                            <img class="testimonial-image" t-att-src="'/ultima_website_snippets/static/src/img/img_frame_2147224786.png'" t-att-alt=""/>
+                                            <!-- Button is visible only if there's a video url -->
+                                            <button class="ult-play-btn" type="button" aria-label="Play video">
+                                                <!-- optional: simple inline triangle icon; feel free to replace with your SVG -->
+                                                <span class="ult-play-icon" aria-hidden="true"></span>
+                                            </button>
+                                        </div>
+                                        <div class="testimonial-content">
+                                            <div style="margin-bottom: 40px;">
+                                                <img src="/ultima_website_snippets/static/src/img/img_fi_7720764.svg"
+                                                     alt="Quote"
+                                                     class="testimonial-quote-img"/>
+                                                <p class="testimonial-quote">ULTIMA plays a vital role in ensuring pure
+                                                    &amp; safe
+                                                    drinking water in Bangladesh. ULTIMA's Reverse Osmosis (R.O.) is an
+                                                    Ultra Modern
+                                                    Technology for water purification systems.
+                                                </p>
+                                            </div>
+
+                                            <div class="testimonial-author">
+                                                <img src="/ultima_website_snippets/static/src/img/img_rectangle_34624779.png"
+                                                     alt="Author" class="author-avatar"/>
+                                                <div class="author-info">
+                                                    <h4 class="author-name">Engr. H M Jahidul Islam</h4>
+                                                    <p class="author-title">MD, ALM Steel</p>
+                                                </div>
+                                                <div style="display: flex; align-items: center; gap: 12px;">
+                                                    <button class="slider-button prev"
+                                                            data-bs-target="#ultTestimonialCarousel"
+                                                            data-bs-slide="prev" style="width: 32px; height: 32px;">
+                                                        <img src="/ultima_website_snippets/static/src/img/img_frame_light_blue_700.svg"
+                                                             alt="Previous"/>
+                                                    </button>
+                                                    <button class="slider-button next"
+                                                            data-bs-target="#ultTestimonialCarousel"
+                                                            data-bs-slide="next" style="width: 32px; height: 32px;">
+                                                        <img src="/ultima_website_snippets/static/src/img/img_arrow_right.svg"
+                                                             alt="Next"/>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+
+    <template id="ult_testimonial_video_option_template" name="ULT Testimonial · Video">
+        <we-title string="Video"/>
+        <we-input data-name="video_url"
+                  string="YouTube URL"
+                  placeholder="https://youtu.be/VIDEO_ID or https://www.youtube.com/watch?v=VIDEO_ID"/>
+        <we-button-group>
+            <we-button data-name="clear_url" string="Clear" icon="fa fa-times"/>
+            <we-button data-name="prev_slide" string="Prev slide" icon="fa fa-chevron-left"/>
+            <we-button data-name="next_slide" string="Next slide" icon="fa fa-chevron-right"/>
+        </we-button-group>
+        <we-alert data-name="hint" type="info">
+            Edit applies to the <b>active</b> slide in <code>#ultTestimonialCarousel</code>.
+        </we-alert>
+    </template>
+</odoo>

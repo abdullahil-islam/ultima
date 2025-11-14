@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Blog Top Section Template -->
+        <template id="blog_top_section" name="Blog Top Section">
+            <div class="blog-masonary mt-4">
+                <div class="container px-4">
+                    <div class="row">
+                        <div style="height: 250px;
+                        background: aqua;
+                        background-image: url(/ultima_website_snippets/static/src/img/blog_top.png);
+                        background-repeat: no-repeat;
+                        background-size: cover;
+                        border-radius: 32px;
+                        background-position: center;"/>
+                    </div>
+                </div>
+            </div>
+            <div class="blog-section">
+                <div class="container">
+                    <!-- Featured Blog Post -->
+                    <t t-if="featured_blog">
+                        <div class="featured-card">
+                            <div class="blog-card">
+                                <div class="image-wrapper">
+                                    <t t-if="featured_blog.cover_properties and top_cover_images.get(featured_blog.id, '')">
+                                        <img t-att-src="top_cover_images.get(featured_blog.id, '')"
+                                             t-att-alt="featured_blog.name"
+                                             class="img-fluid"/>
+                                    </t>
+                                    <t t-else="">
+                                        <img src="/website_blog/static/src/img/cover_1.jpg"
+                                             t-att-alt="featured_blog.name"
+                                             class="img-fluid"/>
+                                    </t>
+                                </div>
+                                <div class="blog-content-wrapper">
+                                    <div class="blog-date">
+                                        <div class="month">
+                                            <t t-esc="featured_blog.create_date.strftime('%b').upper()"/>
+                                        </div>
+                                        <div class="day">
+                                            <t t-esc="featured_blog.create_date.strftime('%d')"/>
+                                        </div>
+                                    </div>
+                                    <div class="blog-content">
+                                        <h2 class="blog-title">
+                                            <t t-esc="featured_blog.name"/>
+                                        </h2>
+                                        <p class="blog-description">
+                                            <t t-esc="featured_blog.teaser or featured_blog.subtitle"/>
+                                        </p>
+                                        <a t-attf-href="/blog/#{slug(featured_blog.blog_id)}/#{slug(featured_blog)}"
+                                           class="view-blog-btn">
+                                            View Blog
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+
+                    <!-- Grid of Latest Blog Posts -->
+                    <t t-if="latest_blogs">
+                        <div class="row g-4 latest-blog-cards">
+                            <t t-foreach="latest_blogs" t-as="blog">
+                                <div class="col-lg-6">
+                                    <div class="blog-card">
+                                        <div class="image-wrapper">
+                                            <t t-if="blog.cover_properties and top_cover_images.get(blog.id, '')">
+                                                <img t-att-src="top_cover_images.get(blog.id, '')"
+                                                     t-att-alt="blog.name"
+                                                     class="img-fluid"/>
+                                            </t>
+                                            <t t-else="">
+                                                <img src="/website_blog/static/src/img/cover_1.jpg"
+                                                     t-att-alt="blog.name"
+                                                     class="img-fluid"/>
+                                            </t>
+                                        </div>
+                                        <div class="blog-content-wrapper">
+                                            <div class="blog-date">
+                                                <div class="month">
+                                                    <t t-esc="blog.create_date.strftime('%b').upper()"/>
+                                                </div>
+                                                <div class="day">
+                                                    <t t-esc="blog.create_date.strftime('%d')"/>
+                                                </div>
+                                            </div>
+                                            <div class="blog-content">
+                                                <h3 class="blog-title">
+                                                    <t t-esc="blog.name"/>
+                                                </h3>
+                                                <p class="blog-description">
+                                                    <t t-esc="blog.teaser or blog.subtitle"/>
+                                                </p>
+                                                <a t-attf-href="/blog/#{slug(blog.blog_id)}/#{slug(blog)}"
+                                                   class="view-blog-btn">
+                                                    View Blog
+                                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                                                    </svg>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </t>
+                        </div>
+                    </t>
+                </div>
+            </div>
+        </template>
+
+        <!-- Inherit Blog List Template to add the top section -->
+        <template id="blog_list_inherit_top_section" inherit_id="website_blog.blog_post_short" name="Blog Top Section Integration">
+            <xpath expr="//div[@id='o_wblog_blog_top']" position="after">
+                <t t-call="ultima_website_snippets.blog_top_section"/>
+            </xpath>
+        </template>
+    </data>
+</odoo>

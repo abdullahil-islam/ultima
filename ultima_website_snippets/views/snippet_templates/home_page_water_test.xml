@@ -1,0 +1,17 @@
+<odoo>
+    <template id="s_ultima_home_water_test" name="ULTIMA Water Test">
+        <section class="ult_home_water_test_wrapper o_snippet_body">
+            <div class="water-test" style="background-image: url('/ultima_website_snippets/static/src/img/img_5.png');">
+                <div class="cta-section">
+                    <div style="text-align: center">
+                        <h2 class="cta-title">Stay safe, Test Your Water</h2>
+                        <h3 class="cta-subtitle">
+                        For <span class="strikethrough">12,500 BDT</span> Free
+                        </h3>
+                        <button class="cta-button">Test your water quality</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

@@ -1,0 +1,28 @@
+<odoo>
+    <template id="s_ultima_home_consultation" name="ULTIMA Consultation">
+        <section class="ult_home_consultation_wrapper o_snippet_body">
+            <div class="container">
+                <div class="consultation-inner">
+                    <div class="consultation-content">
+                        <h2 class="consultation-title">
+                            Book a Free Professional Consultation
+                        </h2>
+                        <h2 class="ult-section-heading waves">Connect With Us</h2>
+<!--                        <img src="/ultima_website_snippets/static/src/img/img_connect_with_us.png" alt="Connect with us"-->
+<!--                             style="width: 78%; max-width: 530px; margin: 0 auto 20px;"/>-->
+                        <h3 class="consultation-subtitle">
+                            to Explore The Ideal Solution
+                        </h3>
+                        <p class="consultation-text">We offer
+                            water quality testing and customized treatment solutions based on results and customer
+                            needs, along with expert consultancy and support. With 50 years of experience, we provide
+                            industrial water treatment solutions like WTP, ETP, and SWTP, following global standards and
+                            partnering with Chinese, German, and Dutch companies for engineering expertise.
+                        </p>
+                        <p/>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

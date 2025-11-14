@@ -1,0 +1,397 @@
+<odoo>
+    <template id="s_ultima_home_products" name="ULTIMA Products">
+        <section class="ult_home_products_wrapper o_snippet_body mb-4">
+            <div class="products">
+                <div class="container">
+                    <h2 class="ult-section-title">Water treatment solutions</h2>
+                    <h2 class="ult-section-heading waves">ULTIMA RO-Purifiers</h2>
+<!--                    <img class="img-fluid" src="/ultima_website_snippets/static/src/img/img_ultima_ro_purifiers.png"-->
+<!--                         alt="ULTIMA RO Purifiers"/>-->
+                    <div class="products-header">
+                        <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                            <div class="tab-navigation">
+                                <button class="tab-button active" data-target="home_carousel" data-tagname="Home">Home</button>
+                                <button class="tab-button" data-target="office_carousel" data-tagname="Office">Office</button>
+                                <button class="tab-button" data-target="industrial_carousel" data-tagname="Industrial">Industry</button>
+                            </div>
+
+                            <div class="slider-controls" id="home-slider-controls">
+                                <button class="slider-button prev" type="button" data-bs-target="#home_carousel" data-bs-slide="prev">
+                                    <i class="fa fa-chevron-left"/>
+                                </button>
+                                <button class="slider-button next" type="button" data-bs-target="#home_carousel" data-bs-slide="next">
+                                    <i class="fa fa-chevron-right"/>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel 1: Home -->
+                    <div id="home_carousel" class="carousel product-carousel slide" data-bs-ride="carousel" data-bs-interval="100000">
+                        <div class="carousel-inner">
+                            <!-- Slide 1 -->
+                            <div class="carousel-item active">
+                                <div class="product-slider">
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Ultima Crystal RO Water Purifier (Without UV)</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 19900.00 BDT</span>
+                                                <a role="button" href="#" class="buy-button">Buy now</a>
+                                            </div>
+                                            <div class="product-info">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Ultima Royal RO Water Purifier (Metallic Gold)</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 25900 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info d-none">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Ultima Royal RO Water Purifier (Snow White)</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 28000 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info d-none">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Ultima Royal RO Water Purifier (Ocean Blue)</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 15000 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info d-none">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2 -->
+                            <div class="carousel-item">
+                                <div class="d-flex justify-content-between">
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Ultima Water Dispenser</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 26900 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info d-none">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Repeat 3 more product-card divs here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel 2: Office / Business -->
+                    <div id="office_carousel" class="carousel slide product-carousel d-none" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <!-- Slide 1 -->
+                            <div class="carousel-item active">
+                                <div class="product-slider">
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Ultima Light Commercial Water Purifier (200 GPD)</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 30000 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info d-none">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Product 2</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 25000 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info d-none">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Product 3</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 28000 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info d-none">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Product 4</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 15000 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info d-none">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2 -->
+                            <div class="carousel-item">
+                                <div class="d-flex justify-content-between">
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Product 5</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 22000 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info d-none">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Repeat 3 more product-card divs here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel 3: Industrial -->
+                    <div id="industrial_carousel" class="carousel slide product-carousel d-none" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <!-- Slide 1 -->
+                            <div class="carousel-item active">
+                                <div class="product-slider">
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Carouse 3 Water Purifier</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 30000 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info d-none">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Product 2</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 25000 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info d-none">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Product 3</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 28000 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info d-none">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Product 4</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 15000 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info d-none">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2 -->
+                            <div class="carousel-item">
+                                <div class="d-flex justify-content-between">
+                                    <div class="product-card"
+                                         style="background-image: url('/ultima_website_snippets/static/src/img/img_.png');">
+                                        <div class="product-overlay">
+                                            <h3 class="product-name">Product 5</h3>
+                                            <div class="product-footer">
+                                                <span class="product-price">৳ 22000 BDT</span>
+                                                <button class="buy-button">Buy now</button>
+                                            </div>
+                                            <div class="product-info">
+                                                <div class="product-details">
+                                                    <span>100 GDP</span>
+                                                    <span class="dot"/>
+                                                    <span>7 Stage</span>
+                                                    <span class="dot"/>
+                                                    <span>3.2 Gallon Tank</span>
+                                                </div>
+                                                <p class="product-guarantee">1 Year Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Repeat 3 more product-card divs here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

@@ -1,0 +1,74 @@
+/* Shop Page Hero Section */
+.ult_shop_hero_wrapper .carousel-item {
+    background: linear-gradient(rgba(0, 0, 0, 0.0), rgba(0, 0, 0, 0.7)), url(/ultima_website_snippets/static/src/img/img_4.png);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+.ult_shop_hero_wrapper .slide-card {
+    min-width: 100%;
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    scroll-snap-align: start;
+}
+
+.ult_shop_hero_wrapper .slide-content {
+    position: relative;
+    padding: 40px 24px;
+    color: #fff;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    box-shadow: 0px 29px 51px rgba(13, 17, 25, 0.19);
+}
+
+.ult_shop_hero_wrapper .slider-controls{
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.ult_shop_hero_wrapper .slider-btn{
+    width: 48px;
+    height: 48px;
+    border-radius: 24px;
+    border: 1px solid #0073e6;
+    cursor: pointer;
+    color: #0073E6;
+}
+
+.ult_shop_hero_wrapper .slider-btn:hover {
+    color: #fff;
+    background: #0073E6;
+}
+
+@media (max-width: 992px) {
+    .ult_shop_hero_wrapper .hero-section {
+        padding: 0px 40px;
+    }
+    .ult_shop_hero_wrapper .slide-content {
+        min-height: 450px
+    }
+}
+
+@media (max-width: 768px) {
+    .ult_shop_hero_wrapper .hero-section {
+        padding: 0px 20px;
+    }
+    .ult_shop_hero_wrapper .slide-content {
+        min-height: 400px
+    }
+}
+
+@media (max-width: 420px) {
+    .ult_shop_hero_wrapper .hero-section {
+        padding: 0px 10px;
+    }
+}
+
+
+
+

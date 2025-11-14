@@ -1,0 +1,63 @@
+<odoo>
+    <template id="ultima_products" inherit_id="website_sale.products">
+        <xpath expr="//div[hasclass('o_wsale_products_main_row')]" position="before">
+            <div class="row align-items-center flex-nowrap mt-4">
+                <h2 class="ult-section-heading waves centered">Our Products</h2>
+            </div>
+        </xpath>
+    </template>
+    
+    <template id="ultima_products_item" inherit_id="website_sale.products_item">
+        <xpath expr="//form" position="replace">
+            <form action="/shop/cart/update" method="post" class="oe_product_cart h-100 d-flex"
+                  t-att-data-publish="product.website_published and 'on' or 'off'"
+                  itemscope="itemscope" itemtype="http://schema.org/Product">
+
+                <t t-set="product_href" t-value="keep(product.website_url, page=(pager['page']['num'] if pager['page']['num']&gt;1 else None))" />
+                <t t-set="image_type" t-value="product._get_suitable_image_size(ppr, td_product['x'], td_product['y'])"/>
+<!--                <t t-set="image_url" t-value="f'/web/image/product.template/{product.id}/{image_type}'"/>-->
+                <t t-set="template_price_vals" t-value="get_product_prices(product)"/>
+                <div class="ult-product-card" t-attf-style="background-image: url('/web/image/product.template/#{product.id}/#{image_type}');">
+                    <a t-att-href="product_href" class="h-100 position-relative" itemprop="url" contenteditable="false">
+                        <div class="ult-product-overlay">
+                            <h3 class="ult-product-name" t-field="product.name">Ultima Crystal RO Water Purifier (Without UV)</h3>
+                            <div class="ult-product-footer">
+                                <div class="ult-product-price product-price" itemprop="offers" itemscope="itemscope" itemtype="http://schema.org/Offer">
+                                    <span class="h6 mb-0" t-if="template_price_vals['price_reduce'] or not website.prevent_zero_price_sale" t-esc="template_price_vals['price_reduce']" t-options="{'widget': 'monetary', 'display_currency': website.currency_id}"/>
+                                    <span class="h6 mb-0" t-elif="any(ptav.price_extra for ptav in product.attribute_line_ids.product_template_value_ids)">&amp;nbsp;</span>
+                                    <span class="h6 mb-0" t-else="" t-field="website.prevent_zero_price_sale_text"/>
+                                    <t t-if="'base_price' in template_price_vals and (template_price_vals['base_price'] &gt; template_price_vals['price_reduce']) and (template_price_vals['price_reduce'] or not website.prevent_zero_price_sale)">
+                                        <del t-attf-class="old-price me-1 h6 mb-0" style="white-space: nowrap;">
+                                            <em class="small" t-esc="template_price_vals['base_price']" t-options="{'widget': 'monetary', 'display_currency': website.currency_id}" />
+                                        </del>
+                                    </t>
+                                    <span itemprop="price" style="display:none;" t-esc="template_price_vals['price_reduce']" />
+                                    <span itemprop="priceCurrency" style="display:none;" t-esc="website.currency_id.name" />
+                                </div>
+<!--                                <button id="ult-shop-buy-now-btn" class="ult-buy-button" data-visitor-choice="false" t-att-data-product-variant-id="product.product_variant_id.id">-->
+<!--                                    Buy Now-->
+<!--                                </button>-->
+                                <a role="button" href="#" id="ult-shop-buy-now-btn" itemprop="url" contenteditable="false" class="ult-buy-button" t-att-data-product-variant-id="product.product_variant_id.id">Buy now</a>
+                            </div>
+                            <div class="ult-product-info">
+                                <div class="ult-product-details">
+                                    <span t-field="product.feature_01"/>
+                                    <span t-if="product.feature_02" class="dot"/>
+                                    <span t-field="product.feature_02"/>
+                                    <span t-if="product.feature_03" class="dot"/>
+                                    <span t-field="product.feature_03"/>
+                                </div>
+                                <p class="ult-product-guarantee" t-field="product.feature_04"/>
+                            </div>
+                            <div class="o_wsale_product_btn"/>
+                        </div>
+                        <t t-set="bg_color" t-value="td_product['ribbon']['bg_color'] or ''"/>
+                        <t t-set="text_color" t-value="td_product['ribbon']['text_color']"/>
+                        <t t-set="bg_class" t-value="td_product['ribbon']['html_class']"/>
+                        <span t-attf-class="o_ribbon o_not_editable #{bg_class}" t-attf-style="#{text_color and ('color: %s; ' % text_color)}#{bg_color and 'background-color:' + bg_color}" t-out="td_product['ribbon']['html'] or ''"/>
+                    </a>
+                </div>
+            </form>
+        </xpath>
+    </template>
+</odoo>

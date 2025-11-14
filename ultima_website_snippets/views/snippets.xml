@@ -1,0 +1,28 @@
+<odoo>
+    <template id="ultima_website_snippets" inherit_id="website.snippets">
+        <div id="snippet_structure" position="before">
+            <div id="tp_snippet_dynamic" class="o_panel">
+                <div class="o_panel_header">Ultima Snippets</div>
+                <div class="o_panel_body">
+<!--                    <t t-snippet="ultima_website_snippets.s_ult_join_testimonials" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/hero_thumb.png"/>-->
+                    <t t-snippet="ultima_website_snippets.s_ultima_hero" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/hero_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_features" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_home_products" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_home_work_process" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_home_comparison" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_home_water_safety" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_home_water_quality" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_home_water_test" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_home_testimonials" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_home_clients" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_home_consultation" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_home_giants" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_shop_hero" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_shop_promo" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_accordion" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                    <t t-snippet="ultima_website_snippets.s_ultima_prod_description" t-thumbnail="/ultima_website_snippets/static/src/img/thumbs/features_thumb.png"/>
+                </div>
+            </div>
+        </div>
+    </template>
+</odoo>

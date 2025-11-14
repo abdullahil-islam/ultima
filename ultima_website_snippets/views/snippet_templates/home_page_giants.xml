@@ -1,0 +1,31 @@
+<odoo>
+    <template id="s_ultima_home_giants" name="ULTIMA Giants">
+        <section class="ult_home_giants_wrapper o_snippet_body">
+            <div class="ultima-giants">
+                <div class="container">
+                    <header class="ug-header">
+                        <h2 class="centered ult-section-title">When the Giants Need Safe Water</h2>
+                        <h2 class="centered ult-section-heading waves">They All Pick the Same Name: ULTIMA</h2>
+                    </header>
+
+                    <div class="logos">
+                        <div class="logos-slide">
+                            <img class="ug-logo o_we_custom_image" data-oe-image="images" src="/ultima_website_snippets/static/src/img/img_rectangle.png" alt="Brand A" loading="lazy" width="206" height="46"/>
+
+                            <img class="ug-logo o_we_custom_image" data-oe-image="images" src="/ultima_website_snippets/static/src/img/invert_logo.png" alt="Brand B" loading="lazy" width="178" height="52"/>
+
+                            <img class="ug-logo o_we_custom_image" data-oe-image="images" src="/ultima_website_snippets/static/src/img/img_rectangle_52x178.png" alt="Brand C" loading="lazy" width="178" height="52"/>
+
+                            <img class="ug-logo o_we_custom_image" data-oe-image="images" src="/ultima_website_snippets/static/src/img/img_rectangle_82x122.png" alt="Brand D" loading="lazy" width="122" height="82"/>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <script>
+          var copy = document.querySelector(".logos-slide").cloneNode(true);
+          document.querySelector(".logos").appendChild(copy);
+        </script>
+    </template>
+</odoo>

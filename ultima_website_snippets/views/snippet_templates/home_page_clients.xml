@@ -1,0 +1,35 @@
+<odoo>
+    <template id="s_ultima_home_clients" name="ULTIMA Clients">
+        <section class="ult_home_clients_wrapper o_snippet_body">
+            <div style="margin-top: 162px; padding: 0 12px;">
+                <div class="container">
+                    <div style="text-align: center; margin-bottom: 40px;">
+                        <h2 class="ult-section-title centered">Chosen by Smart, Satisfied Clients</h2>
+                        <h2 class="centered ult-section-heading waves">Trusted Industrial Water Treatment</h2>
+                        <h2 class="centered ult-section-heading waves">Solutions</h2>
+<!--                        <img src="/ultima_website_snippets/static/src/img/img_trusted_industrial.png"-->
+<!--                             alt="Trusted Industrial Water Treatment Solutions"-->
+<!--                             style="width: 100%; max-width: 1158px; margin: 24px 0;"/>-->
+                    </div>
+
+                    <div style="display: flex; gap: 12px;">
+                        <img src="/ultima_website_snippets/static/src/img/img_frame_2147224812_670x476.png"
+                             alt="Client 1" style="width: 34%; border-radius: 12px;"/>
+                        <div style="display: flex; flex-direction: column; gap: 12px; flex: 1;">
+                            <img src="/ultima_website_snippets/static/src/img/img_frame_2147225122.png" alt="Client 2"
+                                 style="width: 100%; border-radius: 12px;"/>
+                            <img src="/ultima_website_snippets/static/src/img/img_frame_2147225123.png" alt="Client 3"
+                                 style="width: 100%; border-radius: 12px;"/>
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 12px; width: 26%;">
+                            <img src="/ultima_website_snippets/static/src/img/img_frame_2147225122_430x378.png"
+                                 alt="Client 4" style="width: 100%; border-radius: 12px;"/>
+                            <img src="/ultima_website_snippets/static/src/img/img_frame_2147225124.png" alt="Client 5"
+                                 style="width: 100%; border-radius: 12px;"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- The actual snippet template -->
+    <template id="s_ultima_prod_description" name="Green Pure Tabs">
+        <section class="ult_tabs_section o_snippet_body">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <!-- Tabs header -->
+                        <ul class="nav nav-tabs ult-tabs-header" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active"
+                                        data-bs-toggle="tab"
+                                        data-bs-target="#tab-overview"
+                                        type="button" role="tab" aria-controls="tab-overview" aria-selected="true">
+                                    Overview
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link"
+                                        data-bs-toggle="tab"
+                                        data-bs-target="#tab-kits"
+                                        type="button" role="tab" aria-controls="tab-kits" aria-selected="false">
+                                    Kits
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link"
+                                        data-bs-toggle="tab"
+                                        data-bs-target="#tab-manual"
+                                        type="button" role="tab" aria-controls="tab-manual" aria-selected="false">
+                                    Manual
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link"
+                                        data-bs-toggle="tab"
+                                        data-bs-target="#tab-disclaimer"
+                                        type="button" role="tab" aria-controls="tab-disclaimer" aria-selected="false">
+                                    Disclaimer
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link"
+                                        data-bs-toggle="tab"
+                                        data-bs-target="#tab-faq"
+                                        type="button" role="tab" aria-controls="tab-faq" aria-selected="false">
+                                    FAQ
+                                </button>
+                            </li>
+                        </ul>
+
+                        <!-- Tabs body -->
+                        <div class="tab-content ult-tabs-body" data-tab-uid="__WILL_BE_UNIQ__">
+
+                            <!-- OVERVIEW -->
+                            <div id="tab-overview" class="tab-pane fade show active" role="tabpanel">
+                                <div class="ult-intro o_editable">
+                                    <p>
+                                        The Green Pure RO Water Purifier combines advanced 7-stage purification technology with
+                                        mineral enrichment to deliver water that’s not just pure but also beneficial for your health.
+                                        Specifically designed for Bangladeshi households, it’s the ultimate solution for clean,
+                                        great-tasting water.
+                                    </p>
+                                </div>
+
+                                <div class="ult-features">
+                                    <h3 class="ult-section-title o_editable">Premium Features</h3>
+                                    <ul class="ult-feature-list">
+                                        <li class="feature">
+                                            <div class="title">100 GPD Capacity</div>
+                                            <div class="desc">Purifies 378 liters of water daily — perfect for families.</div>
+                                        </li>
+                                        <li class="feature">
+                                            <div class="title">7-Stage Advanced Filtration</div>
+                                            <div class="desc">Removes contaminants while adding essential minerals.</div>
+                                        </li>
+                                        <li class="feature">
+                                            <div class="title">3.2-Gallon Storage Tank</div>
+                                            <div class="desc">Ensures you always have clean water on hand.</div>
+                                        </li>
+                                        <li class="feature">
+                                            <div class="title">Energy-Efficient 44W Booster Pump</div>
+                                            <div class="desc">Saves energy without compromising performance.</div>
+                                        </li>
+                                        <li class="feature">
+                                            <div class="title">1-Year Manufacturer Warranty</div>
+                                            <div class="desc">Reliable performance with professional installation.</div>
+                                        </li>
+                                        <li class="feature">
+                                            <div class="title">2-Year Pump Guarantee</div>
+                                            <div class="desc">Extra peace of mind for long-term use.</div>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="ult-specs">
+                                    <h3 class="ult-section-title o_editable">Technical Specifications</h3>
+                                    <ul class="ult-spec-list o_editable">
+                                        <li><span class="label">Daily Capacity</span><span class="value">378 Liters (100 GPD)</span></li>
+                                        <li><span class="label">Storage Capacity</span><span class="value">3.2 Gallons</span></li>
+                                        <li><span class="label">Power Consumption</span><span class="value">44W Booster Pump</span></li>
+                                        <li><span class="label">Faucet Type</span><span class="value">Silver (Regular)</span></li>
+                                        <li><span class="label">Installation</span><span class="value">Wall-mounted, Professional Installation Included</span></li>
+                                        <li><span class="label">Warranty</span><span class="value">1 Year (Booster Pump &amp; Adapter)</span></li>
+                                        <li><span class="label">Pump Guarantee</span><span class="value">2 Years</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- KITS -->
+                            <div id="tab-kits" class="tab-pane fade" role="tabpanel">
+                                <div class="o_editable">
+                                    <h3>Kits</h3>
+                                    <p>Describe the included kits, replacement filters, and optional add-ons.</p>
+                                </div>
+                            </div>
+
+                            <!-- MANUAL -->
+                            <div id="tab-manual" class="tab-pane fade" role="tabpanel">
+                                <div class="o_editable">
+                                    <h3>Manual</h3>
+                                    <p>Upload a PDF link, add step-by-step installation notes, or embed videos.</p>
+                                </div>
+                            </div>
+
+                            <!-- DISCLAIMER -->
+                            <div id="tab-disclaimer" class="tab-pane fade" role="tabpanel">
+                                <div class="o_editable">
+                                    <h3>Disclaimer</h3>
+                                    <p>Safety notes, usage conditions, service terms, and regional variations.</p>
+                                </div>
+                            </div>
+
+                            <!-- FAQ -->
+                            <div id="tab-faq" class="tab-pane fade" role="tabpanel">
+                                <div class="o_editable">
+                                    <h3>FAQ</h3>
+                                    <p>Add common questions and answers about capacity, filters, and maintenance.</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="ult-rev-heading-wrap">
+                            <h2 class="ult-rev-heading o_editable">Reviews and rating</h2>
+                        </div>
+
+                        <!-- Reviews list -->
+                        <div class="ult-rev-list">
+                            <!-- Review item (clone this in editor) -->
+                            <article class="ult-rev-item o_we_cloneable" data-rating="4.5">
+                                <div class="ult-rev-row">
+                                    <div class="ult-rev-main">
+                                        <div class="ult-rev-top">
+                                            <img class="ult-rev-avatar" src="/ultima_website_snippets/static/src/img/mridul.jpg" alt="Reviewer"/>
+                                            <div class="ult-rev-top-content">
+                                                <div class="ult-rev-name o_editable">Mridul Ishat</div>
+                                                <!-- Stars bar (auto-fills from data-rating) -->
+                                                <div class="ult-rev-stars" aria-label="4.5 out of 5">
+                                                    <span class="star full">★</span>
+                                                    <span class="star full">★</span>
+                                                    <span class="star full">★</span>
+                                                    <span class="star full">★</span>
+                                                    <span class="star half">★</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="ult-rev-text o_editable">
+                                            ULTIMA plays a vital role in ensuring pure &amp; safe drinking water in Bangladesh.
+                                            ULTIMA’s Reverse Osmosis (R.O.) is an Ultra Modern Technology for water purification systems.
+                                        </div>
+                                    </div>
+                                </div>
+                                <hr class="ult-rev-sep"/>
+                            </article>
+                            <article class="ult-rev-item o_we_cloneable" data-rating="4.5">
+                                <div class="ult-rev-row">
+                                    <div class="ult-rev-main">
+                                        <div class="ult-rev-top">
+                                            <img class="ult-rev-avatar" src="/ultima_website_snippets/static/src/img/mridul.jpg" alt="Reviewer"/>
+                                            <div class="ult-rev-top-content">
+                                                <div class="ult-rev-name o_editable">Mridul Ishat</div>
+                                                <!-- Stars bar (auto-fills from data-rating) -->
+                                                <div class="ult-rev-stars" aria-label="4.5 out of 5">
+                                                    <span class="star full">★</span>
+                                                    <span class="star full">★</span>
+                                                    <span class="star full">★</span>
+                                                    <span class="star full">★</span>
+                                                    <span class="star full">★</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="ult-rev-text o_editable">
+                                            ULTIMA plays a vital role in ensuring pure &amp; safe drinking water in Bangladesh.
+                                            ULTIMA’s Reverse Osmosis (R.O.) is an Ultra Modern Technology for water purification systems.
+                                        </div>
+                                    </div>
+                                </div>
+                                <hr class="ult-rev-sep"/>
+                            </article>
+                            <article class="ult-rev-item o_we_cloneable" data-rating="4.5">
+                                <div class="ult-rev-row">
+                                    <div class="ult-rev-main">
+                                        <div class="ult-rev-top">
+                                            <img class="ult-rev-avatar" src="/ultima_website_snippets/static/src/img/mridul.jpg" alt="Reviewer"/>
+                                            <div class="ult-rev-top-content">
+                                                <div class="ult-rev-name o_editable">Mridul Ishat</div>
+                                                <!-- Stars bar (auto-fills from data-rating) -->
+                                                <div class="ult-rev-stars" aria-label="4.5 out of 5">
+                                                    <span class="star full">★</span>
+                                                    <span class="star full">★</span>
+                                                    <span class="star full">★</span>
+                                                    <span class="star full">★</span>
+                                                    <span class="star full">★</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="ult-rev-text o_editable">
+                                            ULTIMA plays a vital role in ensuring pure &amp; safe drinking water in Bangladesh.
+                                            ULTIMA’s Reverse Osmosis (R.O.) is an Ultra Modern Technology for water purification systems.
+                                        </div>
+                                    </div>
+                                </div>
+                                <hr class="ult-rev-sep"/>
+                            </article>
+                            <article class="ult-rev-item o_we_cloneable" data-rating="4.5">
+                                <div class="ult-rev-row">
+                                    <div class="ult-rev-main">
+                                        <div class="ult-rev-top">
+                                            <img class="ult-rev-avatar" src="/ultima_website_snippets/static/src/img/mridul.jpg" alt="Reviewer"/>
+                                            <div class="ult-rev-top-content">
+                                                <div class="ult-rev-name o_editable">Mridul Ishat</div>
+                                                <!-- Stars bar (auto-fills from data-rating) -->
+                                                <div class="ult-rev-stars" aria-label="4.5 out of 5">
+                                                    <span class="star full">★</span>
+                                                    <span class="star full">★</span>
+                                                    <span class="star full">★</span>
+                                                    <span class="star half">★</span>
+                                                    <span class="star half">★</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="ult-rev-text o_editable">
+                                            ULTIMA plays a vital role in ensuring pure &amp; safe drinking water in Bangladesh.
+                                            ULTIMA’s Reverse Osmosis (R.O.) is an Ultra Modern Technology for water purification systems.
+                                        </div>
+                                    </div>
+                                </div>
+                                <hr class="ult-rev-sep"/>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+    </template>
+
+    <!-- Register the snippet in the Website Builder panel -->
+<!--    <template id="s_green_pure_tabs_snippets" inherit_id="website.snippets" name="Add Green Pure Tabs to panel">-->
+<!--        <xpath expr="//div[@id='s_dynamic_snippets']" position="inside">-->
+<!--            <t t-snippet="green_pure_tabs.s_green_pure_tabs"-->
+<!--               t-thumbnail="/green_pure_tabs/static/description/icon.png"-->
+<!--               data-snippet="green_pure_tabs.s_green_pure_tabs"-->
+<!--               data-name="Green Pure Tabs"/>-->
+<!--        </xpath>-->
+<!--    </template>-->
+</odoo>

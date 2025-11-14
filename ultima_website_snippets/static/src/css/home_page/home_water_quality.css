@@ -1,0 +1,142 @@
+.ult_home_water_quality_wrapper .water-quality-wrap {
+    margin-top: 60px;
+    padding: 0px 10px;
+}
+
+/* Flex container for the two main columns */
+.ult_home_water_quality_wrapper .water-quality {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 20px;
+    align-items: center;
+}
+
+/* Styles for the 'check-report' column */
+.ult_home_water_quality_wrapper .check-report {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.ult_home_water_quality_wrapper .check-report h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #091e42;
+    line-height: 1.4;
+    margin-bottom: 24px;
+}
+
+.ult_home_water_quality_wrapper .check-report .heading {
+    font-size: 30px;
+    letter-spacing: -1px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+
+.ult_home_water_quality_wrapper .check-report img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 24px;
+    margin-bottom: 24px;
+    width: 35%;
+}
+
+.ult_home_water_quality_wrapper .check-report p {
+    font-size: 18px;
+    color: #7e8fad;
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.ult_home_water_quality_wrapper .check-report button {
+    background: none;
+    border: 1px solid #505f79;
+    border-radius: 32px;
+    padding: 16px 28px;
+    color: #505f79;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.ult_home_water_quality_wrapper .check-report button:hover {
+    background-color: #505f79;
+    color: #ffffff;
+}
+
+/* Styles for the 'toxin-rate' column */
+.ult_home_water_quality_wrapper .toxin-rate {
+    width: 100%;
+    position: relative;
+    text-align: center;
+}
+
+.ult_home_water_quality_wrapper .toxin-rate img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (min-width: 540px) {
+    .ult_home_water_quality_wrapper .check-report h2 {
+        font-size: 28px;
+        line-height: 45px;
+    }
+    .ult_home_water_quality_wrapper .check-report .heading {
+        font-size: 45px;
+    }
+}
+
+@media (min-width: 768px) {
+    .ult_home_water_quality_wrapper .water-quality-wrap {
+        margin-top: 80px;
+        padding: 0px 30px;
+    }
+
+    .ult_home_water_quality_wrapper .water-quality {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    .ult_home_water_quality_wrapper .check-report {
+        flex: 1;
+        width: auto;
+        text-align: left;
+    }
+
+    .ult_home_water_quality_wrapper .check-report img:first-of-type {
+        width: 25%;
+    }
+
+    .ult_home_water_quality_wrapper .check-report img:nth-of-type(2) {
+        width: 160px;
+        height: 40px;
+    }
+
+    .ult_home_water_quality_wrapper .check-report p {
+        font-size: 20px;
+        line-height: 25px;
+    }
+
+    .ult_home_water_quality_wrapper .check-report button {
+        padding: 20px 34px;
+    }
+
+    .ult_home_water_quality_wrapper .toxin-rate {
+        width: 40%;
+        order: 1;
+    }
+}
+
+@media (min-width: 992px) {
+    .ult_home_water_quality_wrapper .water-quality-wrap {
+        padding: 0px 56px;
+    }
+    .ult_home_water_quality_wrapper .check-report h2 {
+        font-size: 32px;
+        line-height: 50px;
+    }
+}

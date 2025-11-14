@@ -1,0 +1,132 @@
+/* Hero Section */
+.ult_hero_section_wrapper .hero {
+    background: linear-gradient(139deg, #eff7ff 0%, #cfe7ff 100%);
+    border-radius: 12px;
+    margin: 30px auto;
+    padding: 78px 24px;
+}
+
+.ult_hero_section_wrapper .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.ult_hero_section_wrapper .hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.ult_hero_section_wrapper .hero-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.ult_hero_section_wrapper .hero-subtitle {
+    font-size: 20px;
+    font-weight: 600;
+    color: #505f79;
+    line-height: 25px;
+}
+
+.ult_hero_section_wrapper .hero-main-title {
+    width: 100%;
+    max-width: 1248px;
+}
+
+.ult_hero_section_wrapper .hero-description {
+    font-size: 20px;
+    font-weight: 400;
+    color: #505f79;
+    line-height: 25px;
+}
+
+.ult_hero_section_wrapper .hero-image {
+    width: 100%;
+    max-width: 1076px;
+    border-radius: 32px;
+    margin: 0 86px;
+}
+.ult_hero_section_wrapper .hero-video-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 1076px;
+    margin: 0 86px;
+    border-radius: 32px;
+    overflow: hidden;
+}
+
+.ult_hero_section_wrapper .hero-video-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 16/9; /* keeps proper video ratio */
+    border: 0;
+    border-radius: 32px;
+}
+
+@media (max-width: 992px) {
+    .ult_hero_section_wrapper .hero {
+        margin: 25px auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .ult_hero_section_wrapper .hero-description {
+        font-size: 18px;
+    }
+    .ult_hero_section_wrapper .hero {
+        margin: 20px auto;
+    }
+}
+
+@media (max-width: 420px) {
+    .ult_hero_section_wrapper .hero {
+        margin: 15px auto;
+    }
+    .ult_hero_section_wrapper .hero-subtitle {
+        font-size: 16px;
+    }
+    .ult_hero_section_wrapper .hero-description {
+        font-size: 15px;
+    }
+}
+
+/*
+@media (min-width: 576px) {
+    .ult_hero_section_wrapper .container {
+        max-width: 100%;
+    }
+}
+@media (min-width: 768px) {
+    .ult_hero_section_wrapper .container {
+        max-width: 750px;
+    }
+}
+@media (min-width: 992px) {
+    .ult_hero_section_wrapper .container {
+        max-width: 1000px;
+    }
+}
+@media (min-width: 1200px) {
+    .ult_hero_section_wrapper .container {
+        max-width: 1200px;
+    }
+}
+@media (min-width: 1400px) {
+    .ult_hero_section_wrapper .container {
+        max-width: 1600px;
+    }
+}
+
+
+*/
+
+
+
+

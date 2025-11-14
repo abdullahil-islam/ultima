@@ -1,0 +1,185 @@
+
+/* Testimonials Section */
+.ult_home_testimonials_wrapper .yt-slot {
+  position: relative;
+  width: 100%;
+  max-width: 416px;   /* match your design */
+  height: 488px;      /* match your design */
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+}
+
+.ult_home_testimonials_wrapper .yt-slot iframe {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  border: 0;
+  /* you can add border-radius here too if needed */
+}
+
+
+.ult_home_testimonials_wrapper .testimonials {
+    margin-top: 60px;
+    padding: 0 10px;
+}
+.ult_home_testimonials_wrapper .testimonial-card {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.ult_home_testimonials_wrapper .testimonial-video iframe {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 9 / 16;
+    border: 0;
+}
+
+.ult_home_testimonials_wrapper .testimonial-content {
+    flex: 1;
+    max-width: 100%;
+}
+
+.ult_home_testimonials_wrapper .testimonial-quote-img {
+    width: 80px;
+    height: 70px;
+    margin-bottom: 10px;
+}
+.ult_home_testimonials_wrapper .testimonial-quote {
+    font-size: 18px;
+    font-weight: 400;
+    color: #091e42;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.ult_home_testimonials_wrapper .testimonial-author {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+
+.ult_home_testimonials_wrapper .author-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+}
+
+.ult_home_testimonials_wrapper .author-info {
+    flex: 1;
+    min-width: 150px;
+}
+
+.ult_home_testimonials_wrapper .author-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #004e9b;
+    line-height: 24px;
+    margin: 0;
+}
+
+.ult_home_testimonials_wrapper .author-title {
+    font-size: 14px;
+    font-weight: 400;
+    color: #7e8fad;
+    line-height: 20px;
+    margin: 0;
+}
+
+.ult_home_testimonials_wrapper .testimonial-slider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    color: #7e8fad;
+}
+
+.ult_home_testimonials_wrapper .slider-button {
+    background-color: #f1f5f9;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+    cursor: pointer;
+}
+
+/* For Tablets */
+@media (min-width: 540px) {
+    .ult_home_testimonials_wrapper .testimonial-card {
+        padding: 20px;
+    }
+}
+
+@media (min-width: 768px) {
+    .ult_home_testimonials_wrapper .testimonials {
+        margin-top: 100px;
+        padding: 0 72px;
+    }
+    .ult_home_testimonials_wrapper .testimonial-card {
+        flex-direction: row;
+        align-items: centerf;
+        gap: 40px;
+    }
+
+    .ult_home_testimonials_wrapper .testimonial-image {
+        max-width: 300px;
+        height: 400px;
+    }
+
+    .ult_home_testimonials_wrapper .testimonial-quote-img {
+        width: 80px;
+        height: 70px;
+        margin-bottom: 10px;
+    }
+
+    .ult_home_testimonials_wrapper .testimonial-quote {
+        font-size: 22px;
+        line-height: 36px;
+        margin-bottom: 30px;
+    }
+
+    .ult_home_testimonials_wrapper .author-avatar {
+        width: 60px;
+        height: 60px;
+    }
+
+    .ult_home_testimonials_wrapper .author-name {
+        font-size: 26px;
+        line-height: 32px;
+    }
+
+    .ult_home_testimonials_wrapper .author-title {
+        font-size: 20px;
+        line-height: 25px;
+    }
+
+    .ult_home_testimonials_wrapper .testimonial-slider span {
+        font-size: 20px;
+    }
+}
+
+/* Desktop and above */
+@media (min-width: 992px) {
+    .ult_home_testimonials_wrapper .testimonial-image {
+        max-width: 416px;
+        height: 488px;
+    }
+    .ult_home_testimonials_wrapper .testimonial-quote-img {
+        width: 112px;
+        height: 94px;
+        margin-bottom: 20px;
+    }
+    .ult_home_testimonials_wrapper .testimonial-quote {
+        font-size: 36px;
+        line-height: 50px;
+        margin-bottom: 30px;
+    }
+}

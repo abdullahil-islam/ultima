@@ -1,0 +1,135 @@
+/* ULTIMA Header Snippet styles */
+.ult-header {
+  /* optional wrapper hook if you later add options */
+}
+
+.ult-header {
+  background-color: #ffffff;
+  border-bottom: 2px solid #e3eaf4;
+}
+
+/* Top bar */
+.ult-header .top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 15px 8px 15px;
+  height: 40px;
+}
+
+.ult-header .contact-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ult-header .contact-info img {
+  width: 24px;
+  height: 24px;
+}
+.ult-header .contact-info span {
+  font-size: 12px;
+  font-weight: 500;
+  color: #505f79;
+}
+
+.ult-header .top-links {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+.ult-header .navbar-brand  img{
+    width: 100% !important;
+    height: 100% !important;
+}
+.ult-header .dropdown-item {
+    text-decoration: none;
+    color: #505f79 !important;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.ult-header .top-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  text-decoration: none;
+  color: #505f79 !important;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Main nav */
+.ult-header .main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 72px;
+  height: 68px;
+}
+
+.ult-header .logo {
+  width: 188px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.ult-header .nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.ult-header .nav-item {
+  font-size: 16px;
+  font-weight: 500;
+  color: #505f79;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.ult-header .nav-item.active {
+  color: #018362;
+}
+
+.ult-header .shop-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.ult-header .shop-underline {
+  width: 72px;
+  height: 8px;
+  object-fit: contain;
+}
+
+/* Basic responsiveness */
+@media (max-width: 1200px) {
+  .ult-header .main-nav { padding: 8px 32px; }
+  .ult-header .top-bar  { padding: 8px 32px; }
+}
+
+@media (max-width: 992px) {
+  .ult-header .nav-menu { gap: 20px; }
+}
+
+@media (max-width: 768px) {
+  .ult-header .top-bar {
+    flex-direction: column;
+    height: auto;
+    gap: 6px;
+    padding: 8px 16px;
+  }
+  .ult-header .main-nav {
+    flex-direction: column;
+    gap: 12px;
+    padding: 8px 16px;
+    height: auto;
+  }
+  .ult-header .nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+}

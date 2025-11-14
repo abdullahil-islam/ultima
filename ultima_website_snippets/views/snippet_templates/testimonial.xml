@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- The snippet template -->
+    <template id="s_ult_join_testimonials" name="ULT Join Testimonials">
+        <section class="s_ult_join_testimonials o_snippet_body" data-name="ULT Join Testimonials">
+            <div class="container">
+                <!-- Eyebrow -->
+                <p class="eyebrow">Thousands chose health over risk</p>
+                <!-- Big blue gradient heading -->
+                <h2 class="headline gradient-blue">join 10,000+ smart individuals.</h2>
+
+                <!-- Built-in Carousel -->
+                <div id="ultJoinCarousel" class="s_carousel carousel slide" data-bs-ride="false" data-bs-interval="0"
+                     aria-label="Customer testimonials">
+                    <!-- Indicators -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#ultJoinCarousel" data-bs-slide-to="0" class="active"
+                                aria-current="true" aria-label="Slide 1"/>
+                        <button type="button" data-bs-target="#ultJoinCarousel" data-bs-slide-to="1"
+                                aria-label="Slide 2"/>
+                        <button type="button" data-bs-target="#ultJoinCarousel" data-bs-slide-to="2"
+                                aria-label="Slide 3"/>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <!-- Slide 1 -->
+                        <div class="carousel-item active">
+                            <div class="slide-grid">
+                                <figure class="slide__media">
+                                    <!-- Replace via website editor -->
+                                    <img src="/website/static/src/img/snippets_demo_img_2.jpg"
+                                         alt="Testimonial media 1"/>
+                                    <span class="play-badge" aria-hidden="true">▶</span>
+                                </figure>
+
+                                <div class="slide__content">
+                                    <blockquote class="slide__quote">
+                                        <svg class="qmarks" viewBox="0 0 64 64" aria-hidden="true">
+                                            <path d="M28 44H12c0-8 2-14 6-18 4-4 8-6 12-6v12c-4 0-6 2-6 6h4v6Zm32 0H44c0-8 2-14 6-18 4-4 8-6 12-6v12c-4 0-6 2-6 6h4v6Z"
+                                                  fill="none" stroke="rgba(127,178,255,0.8)" stroke-width="2"/>
+                                        </svg>
+                                        ULTIMA plays a vital role in ensuring pure &amp; safe drinking water in
+                                        Bangladesh.
+                                        ULTIMA’s Reverse Osmosis (R.O.) is an Ultra Modern Technology for water
+                                        purification systems.
+                                    </blockquote>
+                                    <footer class="slide__author">
+                                        <cite class="name">Engr. H M Jahidul Islam</cite>
+                                        <span class="title">MD, ALM Steel</span>
+                                    </footer>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="carousel-item">
+                            <div class="slide-grid">
+                                <figure class="slide__media">
+                                    <img src="/website/static/src/img/snippets_demo_img_3.jpg"
+                                         alt="Testimonial media 2"/>
+                                    <span class="play-badge" aria-hidden="true">▶</span>
+                                </figure>
+                                <div class="slide__content">
+                                    <blockquote class="slide__quote">
+                                        <svg class="qmarks" viewBox="0 0 64 64" aria-hidden="true">
+                                            <path d="M28 44H12c0-8 2-14 6-18 4-4 8-6 12-6v12c-4 0-6 2-6 6h4v6Zm32 0H44c0-8 2-14 6-18 4-4 8-6 12-6v12c-4 0-6 2-6 6h4v6Z"
+                                                  fill="none" stroke="rgba(127,178,255,0.8)" stroke-width="2"/>
+                                        </svg>
+                                        We saw measurable improvements in TDS levels at home within days. Filtration
+                                        quality is exceptional and maintenance is simple.
+                                    </blockquote>
+                                    <footer class="slide__author">
+                                        <cite class="name">Afsana Rahman</cite>
+                                        <span class="title">Parent &amp; Entrepreneur</span>
+                                    </footer>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="carousel-item">
+                            <div class="slide-grid">
+                                <figure class="slide__media">
+                                    <img src="/website/static/src/img/snippets_demo_img_1.jpg"
+                                         alt="Testimonial media 3"/>
+                                    <span class="play-badge" aria-hidden="true">▶</span>
+                                </figure>
+                                <div class="slide__content">
+                                    <blockquote class="slide__quote">
+                                        <svg class="qmarks" viewBox="0 0 64 64" aria-hidden="true">
+                                            <path d="M28 44H12c0-8 2-14 6-18 4-4 8-6 12-6v12c-4 0-6 2-6 6h4v6Zm32 0H44c0-8 2-14 6-18 4-4 8-6 12-6v12c-4 0-6 2-6 6h4v6Z"
+                                                  fill="none" stroke="rgba(127,178,255,0.8)" stroke-width="2"/>
+                                        </svg>
+                                        Installation was quick, and the taste difference is obvious. Highly recommend
+                                        for families focused on wellbeing.
+                                    </blockquote>
+                                    <footer class="slide__author">
+                                        <cite class="name">Mahmudul Hasan</cite>
+                                        <span class="title">Architect</span>
+                                    </footer>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#ultJoinCarousel"
+                            data-bs-slide="prev" aria-label="Previous">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"/>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#ultJoinCarousel"
+                            data-bs-slide="next" aria-label="Next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"/>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+
+                    <!-- Fraction counter -->
+                    <div class="carousel__fraction o_not_editable" data-for="ultJoinCarousel">
+                        <span class="curr">1</span>/
+                        <span class="total">3</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

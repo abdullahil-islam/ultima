@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- The snippet body -->
+    <!--    <template id="s_ultima_header" name="ULTIMA Header" inherit_id="website.layout" active="False">-->
+    <!--        <section class="ult-header o_snippet_body" data-snippet="s_ultima_header" data-name="ULTIMA Header">-->
+    <!--            <header class="header">-->
+    <!--                <div class="top-bar">-->
+    <!--                    <div class="contact-info">-->
+    <!--                        <img src="/ultima_website_snippets/static/src/img/img_frame_24x24.svg" alt="Phone"/>-->
+    <!--                        <span>+880 92468 568</span>-->
+    <!--                    </div>-->
+
+    <!--                    <div class="top-links">-->
+    <!--                        <a href="#" class="top-link">-->
+    <!--                            <img src="/ultima_website_snippets/static/src/img/img_frame.svg" alt="Location"/>-->
+    <!--                            <span>Store location</span>-->
+    <!--                        </a>-->
+
+    <!--                        <a href="#" class="top-link">-->
+    <!--                            <img src="/ultima_website_snippets/static/src/img/img_frame_blue_gray_600.svg" alt="Cart"/>-->
+    <!--                            <span>Cart</span>-->
+    <!--                        </a>-->
+
+    <!--                        <a href="#" class="top-link">-->
+    <!--                            <img src="/ultima_website_snippets/static/src/img/img_frame_blue_gray_600_24x24.svg"-->
+    <!--                                 alt="Account"/>-->
+    <!--                            <span>Account</span>-->
+    <!--                        </a>-->
+    <!--                    </div>-->
+    <!--                </div>-->
+
+    <!--                <nav class="main-nav">-->
+    <!--                    <img src="/ultima_website_snippets/static/src/img/img_layer_1.png" alt="ULTIMA Logo" class="logo"/>-->
+
+    <!--                    <div class="nav-menu">-->
+    <!--                        <a href="#" class="nav-item">Filter KIt</a>-->
+    <!--                        <a href="#" class="nav-item">-->
+    <!--                            RO Maintenance-->
+    <!--                            <img src="/ultima_website_snippets/static/src/img/img_arrow_down.svg" alt="Dropdown"/>-->
+    <!--                        </a>-->
+    <!--                        <a href="#" class="nav-item">-->
+    <!--                            Treatment plant-->
+    <!--                            <img src="/ultima_website_snippets/static/src/img/img_arrow_down.svg" alt="Dropdown"/>-->
+    <!--                        </a>-->
+    <!--                        <a href="#" class="nav-item">Water &amp; Health</a>-->
+    <!--                    </div>-->
+
+    <!--                    <div class="shop-link">-->
+    <!--                        <div style="display:flex; align-items:center; gap:8px">-->
+    <!--                            <img src="/ultima_website_snippets/static/src/img/img_frame_teal_700.svg" alt="Shop"/>-->
+    <!--                            <span style="color:#018362; font-weight:500">Shop</span>-->
+    <!--                        </div>-->
+    <!--                        <img src="/ultima_website_snippets/static/src/img/img_frame_teal_700_8x72.svg" alt="Underline"-->
+    <!--                             class="shop-underline"/>-->
+    <!--                    </div>-->
+    <!--                </nav>-->
+    <!--            </header>-->
+    <!--        </section>-->
+    <!--    </template>-->
+    <template id="template_ultima_header" name="ULTIMA Header" inherit_id="website.layout" active="False">
+        <xpath expr="//header//nav" position="replace">
+            <t t-call="website.navbar">
+                <t t-set="_navbar_classes"
+                   t-valuef="o_header_force_no_radius d-none d-lg-block p-0 shadow-sm rounded-0"/>
+
+                <div class="ult-header o_main_nav" id="o_main_nav">
+                    <div class="container top-bar">
+                        <div class="contact-info">
+                            <img src="/ultima_website_snippets/static/src/img/img_frame_24x24.svg" alt="Phone"/>
+                            <span>+880 92468 568</span>
+                        </div>
+
+                        <div class="top-links">
+                            <a href="#" class="top-link w-100">
+                                <img src="/ultima_website_snippets/static/src/img/img_frame.svg" alt="Location"/>
+                                <span>Store location</span>
+                            </a>
+
+                            <a href="/shop/cart" class="top-link">
+                                <img src="/ultima_website_snippets/static/src/img/img_frame_blue_gray_600.svg"
+                                     alt="Cart"/>
+                                <span>Cart</span>
+                            </a>
+
+<!--                            <a href="#" class="top-link">-->
+<!--                                <img src="/ultima_website_snippets/static/src/img/img_frame_blue_gray_600_24x24.svg"-->
+<!--                                     alt="Account"/>-->
+<!--                                <span>Account</span>-->
+<!--                            </a>-->
+                            <ul class="navbar-nav justify-content-end align-items-center gap-2 w-100 o_header_separator">
+                                <!-- Language Selector -->
+                                <t t-call="website.placeholder_header_language_selector">
+                                    <t t-set="_btn_class"
+                                       t-valuef="nav-link btn-sm d-flex align-items-center fw-bold text-uppercase o_nav-link_secondary"/>
+                                    <t t-set="_txt_class" t-valuef="ms-1"/>
+                                    <t t-set="_dropdown_menu_class" t-valuef="dropdown-menu-end"/>
+                                    <t t-set="_item_class" t-valuef="position-relative"/>
+                                </t>
+                                <!-- Sign In -->
+                                <t t-call="portal.placeholder_user_sign_in">
+                                    <t t-set="_item_class" t-valuef="position-relative"/>
+                                    <t t-set="_link_class"
+                                       t-valuef="top-link btn-sm fw-bold text-uppercase o_nav-link_secondary"/>
+                                </t>
+                                <!-- User Dropdown -->
+                                <t t-call="portal.user_dropdown">
+                                    <t t-set="_user_name" t-value="true"/>
+                                    <t t-set="_item_class" t-valuef="dropdown"/>
+                                    <t t-set="_link_class"
+                                       t-valuef="nav-link btn-sm d-flex align-items-center fw-bold text-uppercase o_nav-link_secondary"/>
+                                    <t t-set="_dropdown_menu_class" t-valuef="top-drop-link dropdown-menu-end"/>
+                                </t>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="container d-flex align-items-center py-2 gap-5">
+                        <!-- Brand -->
+                        <t t-call="website.placeholder_header_brand">
+                            <t t-set="_link_class" t-valuef="me-4"/>
+                        </t>
+                        <div class="w-100">
+                            <!-- Navbar -->
+                            <t t-call="website.navbar_nav">
+                                <t t-set="_nav_class" t-valuef="justify-content-center"/>
+
+                                <!-- Menu -->
+                                <t t-foreach="website.menu_id.child_id" t-as="submenu">
+                                    <t t-call="website.submenu">
+                                        <t t-set="item_class" t-valuef="nav-item px-4"/>
+                                        <t t-set="link_class" t-valuef="nav-link"/>
+                                    </t>
+                                </t>
+                            </t>
+                        </div>
+                        <a class="text-decoration-none" href="/shop">
+                            <div class="shop-link">
+                                <div style="display:flex; align-items:center; gap:8px">
+                                    <img src="/ultima_website_snippets/static/src/img/img_frame_teal_700.svg"
+                                         alt="Shop"/>
+                                    <span style="color:#018362; font-weight:500">Shop</span>
+                                </div>
+                                <img src="/ultima_website_snippets/static/src/img/img_frame_teal_700_8x72.svg"
+                                     alt="Underline"
+                                     class="shop-underline"/>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </t>
+            <t t-call="website.template_header_mobile">
+                <t t-set="_txt_elt_content" t-valuef="list"/>
+                <t t-set="_extra_navbar_classes" t-valuef="o_header_force_no_radius"/>
+            </t>
+        </xpath>
+    </template>
+
+    <!-- Register the snippet in the sidebar under the "Structure" category -->
+    <template id="ult_header_snippet_options" inherit_id="website.snippet_options">
+        <xpath expr="//we-select[@data-variable='header-template']/we-button[last()]" position="after">
+            <we-button title="Ultima Header"
+                       data-name="header_ultima_opt"
+                       data-trigger="regular_header_visibility_opt"
+                       data-customize-website-views="ultima_website_snippets.template_ultima_header"
+                       data-customize-website-variable="'ultima_header'"
+                       data-img="/website/static/src/img/snippets_options/header_template_sales_three.svg"/>
+        </xpath>
+    </template>
+</odoo>

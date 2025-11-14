@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <template id="inherit_posts_loop" inherit_id="website_blog.posts_loop">
+        <xpath expr="//article[@name='blog_post']/t[@t-if='not opt_blog_list_view']" position="replace">
+            <t t-if="not opt_blog_list_view">
+                <t t-if="opt_posts_loop_show_cover" t-call="website_blog.post_cover_image"/>
+                <div class="info-wrapper" style="display: flex; gap: 10px;">
+                    <div class="blog-date">
+                        <div style="font-size: 20px; font-weight: 600; font-family: monospace; color: #002952; text-transform: uppercase; line-height: 22px;">
+                            <time t-field="blog_post.post_date" t-options="{'widget': 'datetime', 'date_only': 'true', 'format': 'LLL'}"/>
+                        </div>
+                        <div style="font-size: 18px; font-weight: 400; font-family: monospace; color: #0073E6;">
+                            <time t-field="blog_post.post_date" t-options="{'widget': 'datetime', 'date_only': 'true', 'format': 'dd'}"/>
+                        </div>
+                    </div>
+                    <div t-att-class="opt_blog_cards_design and 'card-body px-2 py-0 mb-2'">
+                        <t t-call="website_blog.post_heading"/>
+                        <div t-if="is_view_active('website_blog.opt_posts_loop_show_teaser')">
+                            <t t-call="website_blog.post_teaser"/>
+                        </div>
+                    </div>
+                </div>
+            </t>
+        </xpath>
+    </template>
+
+    <template id="inherit_post_heading" inherit_id="website_blog.post_heading">
+        <xpath expr="//a[@t-field='blog_post.name']" position="attributes">
+            <attribute name="style">color: #505F79 !important; font-size: 16px; font-weight: 600;</attribute>
+        </xpath>
+    </template>
+
+    <template id="inherit_post_teaser" inherit_id="website_blog.post_teaser">
+        <xpath expr="//div[@t-field='blog_post.teaser']/.." position="attributes">
+            <attribute name="style">color: #7F90AD !important; font-size: 16px; font-weight: 400;</attribute>
+        </xpath>
+    </template>
+</odoo>

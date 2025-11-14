@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Add fields to Website Configuration -->
+        <record id="view_website_form_inherit_blog_top" model="ir.ui.view">
+            <field name="name">website.form.inherit.blog.top</field>
+            <field name="model">website</field>
+            <field name="inherit_id" ref="website.view_website_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//group[@name='domain']" position="after">
+                    <group string="Blog Top Section" name="blog_top_section">
+                        <field name="featured_blog_id"
+                               options="{'no_create': True, 'no_open': True}"/>
+                        <field name="latest_blog_ids"
+                               widget="many2many_tags"
+                               options="{'no_create': True}"/>
+                    </group>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

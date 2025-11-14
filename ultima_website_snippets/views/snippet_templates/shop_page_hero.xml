@@ -1,0 +1,53 @@
+<odoo>
+    <template id="s_ultima_shop_hero" name="Ultima Shop Hero">
+        <section class="ult_shop_hero_wrapper o_snippet_body mb-4 mt-4">
+            <div class="container">
+                <div class="hero-section">
+                    <div id="shop_hero_carousel" class="carousel product-carousel slide" data-bs-ride="carousel" data-bs-interval="50000">
+                        <div class="carousel-inner">
+                            <!-- Slide 1 -->
+                            <div class="carousel-item active">
+                                <!--Slide 1-->
+                                <div class="slide-card">
+                                    <div class="slide-content">
+                                        <h2>01 Built for Bangladesh's Water</h2>
+                                        <p>Specially designed to handle high TDS levels, arsenic, and local water challenges across Bangladesh</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2 -->
+                            <div class="carousel-item">
+                                <div class="slide-card">
+                                    <div class="slide-content">
+                                        <h2>02 Built for Bangladesh's Water</h2>
+                                        <p>Specially designed to handle high TDS levels, arsenic, and local water challenges across Bangladesh</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 3 -->
+                            <div class="carousel-item">
+                                <div class="slide-card">
+                                    <div class="slide-content">
+                                        <h2>03 Built for Bangladesh's Water</h2>
+                                        <p>Specially designed to handle high TDS levels, arsenic, and local water challenges across Bangladesh</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slider-controls" id="shop-slider-controls">
+                        <button class="slider-btn prev" type="button" data-bs-target="#shop_hero_carousel" data-bs-slide="prev">
+                            <i class="fa fa-chevron-left"/>
+                        </button>
+                        <button class="slider-btn next" type="button" data-bs-target="#shop_hero_carousel" data-bs-slide="next">
+                            <i class="fa fa-chevron-right"/>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>
